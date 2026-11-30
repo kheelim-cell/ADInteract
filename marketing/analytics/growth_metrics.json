@@ -1,148 +1,148 @@
 {
-  "generated_at": "2026-11-23T12:02:03.308979+00:00",
+  "generated_at": "2026-11-30T13:12:52.530592+00:00",
   "ga4": {
     "period_7d": {
-      "sessions": 1209,
-      "total_users": 682,
-      "new_users": 497,
-      "returning_users_pct": 27.1,
-      "share_events": 6,
+      "sessions": 1360,
+      "total_users": 915,
+      "new_users": 736,
+      "returning_users_pct": 19.6,
+      "share_events": 1,
       "top_sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 687
+          "sessions": 951
         },
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 461
+          "sessions": 359
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 29
+          "sessions": 24
         },
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 19
+          "sessions": 16
         },
         {
           "source": "yandex.kz",
           "medium": "referral",
-          "sessions": 13
+          "sessions": 9
         },
         {
           "source": "chatgpt.com",
           "medium": "ai-assistant",
-          "sessions": 6
+          "sessions": 3
         },
         {
-          "source": "facebook.com",
+          "source": "l.instagram.com",
           "medium": "referral",
           "sessions": 3
         },
         {
-          "source": "yahoo",
-          "medium": "organic",
-          "sessions": 3
-        },
-        {
-          "source": "m.facebook.com",
+          "source": "accounts.google.com",
           "medium": "referral",
           "sessions": 2
         },
         {
-          "source": "lm.facebook.com",
+          "source": "facebook.com",
           "medium": "referral",
+          "sessions": 2
+        },
+        {
+          "source": "whatsapp",
+          "medium": "share",
           "sessions": 1
         }
       ],
       "top_landing_pages": [
         {
           "page": "/",
-          "sessions": 408
+          "sessions": 358
         },
         {
           "page": "(not set)",
-          "sessions": 81
-        },
-        {
-          "page": "/investors/calculator",
-          "sessions": 21
-        },
-        {
-          "page": "/ar",
-          "sessions": 18
+          "sessions": 68
         },
         {
           "page": "/?range=1m",
-          "sessions": 14
-        },
-        {
-          "page": "/project/Sea La Vie?project=Sea+La+Vie&layout=2+beds",
           "sessions": 13
         },
         {
-          "page": "/?district=Yas+Island&range=3m&propType=villa&layout=4+beds",
+          "page": "/investors/calculator",
           "sessions": 10
         },
         {
-          "page": "/rental?rsort=median_rent&rdir=desc",
-          "sessions": 10
+          "page": "/?district=Al+Reem+Island",
+          "sessions": 9
+        },
+        {
+          "page": "/ar",
+          "sessions": 9
+        },
+        {
+          "page": "/project/Rixos Residences Al Reem Island?project=Rixos+Residences+Al+Reem+Island&range=1m",
+          "sessions": 9
+        },
+        {
+          "page": "/project/Sea La Vie?project=Sea+La+Vie&layout=2+beds",
+          "sessions": 9
         },
         {
           "page": "",
           "sessions": 8
         },
         {
+          "page": "/?project=Al+Zeina&layout=2+beds",
+          "sessions": 8
+        },
+        {
+          "page": "/?range=1m&type=off-plan",
+          "sessions": 8
+        },
+        {
+          "page": "/?project=Manarat+Living+Ii&layout=2+beds",
+          "sessions": 7
+        },
+        {
           "page": "/?project=Noya+-+Phase+3+-+Luma",
           "sessions": 7
         },
         {
-          "page": "/?type=off-plan&sort=layout",
+          "page": "/rental?rsort=median_rent&rdir=desc",
           "sessions": 7
         },
         {
           "page": "/?district=Yas+Island",
           "sessions": 6
-        },
-        {
-          "page": "/?project=Diva+At+The+Bay+1&layout=3+beds",
-          "sessions": 6
-        },
-        {
-          "page": "/?project=Diva+At+The+Bay+1&range=3m&layout=3+beds",
-          "sessions": 6
-        },
-        {
-          "page": "/?project=Diva+At+The+Bay+2&layout=3+beds",
-          "sessions": 6
         }
       ]
     },
     "period_30d": {
-      "sessions": 5498,
-      "total_users": 3060,
-      "new_users": 2733,
-      "returning_users_pct": 10.7,
-      "share_events": 23,
+      "sessions": 5274,
+      "total_users": 2977,
+      "new_users": 2662,
+      "returning_users_pct": 10.6,
+      "share_events": 16,
       "top_sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 3404
+          "sessions": 3380
         },
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1800
+          "sessions": 1635
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 81
+          "sessions": 91
         },
         {
           "source": "yandex.kz",
@@ -152,16 +152,11 @@
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 31
+          "sessions": 28
         },
         {
           "source": "chatgpt.com",
           "medium": "ai-assistant",
-          "sessions": 23
-        },
-        {
-          "source": "accounts.google.com",
-          "medium": "referral",
           "sessions": 19
         },
         {
@@ -172,74 +167,79 @@
         {
           "source": "l.instagram.com",
           "medium": "referral",
-          "sessions": 9
+          "sessions": 7
         },
         {
           "source": "facebook.com",
           "medium": "referral",
           "sessions": 6
+        },
+        {
+          "source": "m.facebook.com",
+          "medium": "referral",
+          "sessions": 5
         }
       ],
       "top_landing_pages": [
         {
           "page": "/",
-          "sessions": 1520
+          "sessions": 1485
         },
         {
           "page": "(not set)",
-          "sessions": 351
+          "sessions": 317
         },
         {
           "page": "/ar",
-          "sessions": 83
-        },
-        {
-          "page": "/?project=Marina+Gate+I&range=3m&layout=2+beds",
-          "sessions": 73
-        },
-        {
-          "page": "/?project=Marina+Gate+I&layout=2+beds",
-          "sessions": 69
-        },
-        {
-          "page": "/?project=Marina+Gate+Ii&layout=2+beds",
-          "sessions": 54
-        },
-        {
-          "page": "/?project=Marina+Gate+Ii&range=3m&layout=2+beds",
-          "sessions": 54
+          "sessions": 64
         },
         {
           "page": "/investors/calculator",
-          "sessions": 52
+          "sessions": 53
         },
         {
           "page": "/project/Sea La Vie?project=Sea+La+Vie&layout=2+beds",
           "sessions": 49
         },
         {
+          "page": "/?range=1m",
+          "sessions": 41
+        },
+        {
           "page": "/?project=Noya+-+Phase+3+-+Luma",
-          "sessions": 36
-        },
-        {
-          "page": "/?project=Manarat+Living+Iii&layout=1+bed",
-          "sessions": 35
-        },
-        {
-          "page": "/?project=Manarat+Living+Iii&range=3m&layout=1+bed",
-          "sessions": 35
-        },
-        {
-          "page": "/?project=Diva+At+The+Bay+1&range=3m&layout=studio",
           "sessions": 34
         },
         {
-          "page": "/?project=Diva+At+The+Bay+2&range=3m&layout=studio",
-          "sessions": 34
+          "page": "/?project=Manarat+Living+Ii&layout=2+beds",
+          "sessions": 25
         },
         {
-          "page": "/?project=Manarat+Living+Iii&range=3m&layout=2+beds",
-          "sessions": 34
+          "page": "/?district=Yas+Island",
+          "sessions": 24
+        },
+        {
+          "page": "/?project=Manarat+Living+Ii&range=3m&layout=2+beds",
+          "sessions": 24
+        },
+        {
+          "page": "/?district=Al+Reem+Island",
+          "sessions": 23
+        },
+        {
+          "page": "/?project=Diva+At+The+Bay+1&range=3m&layout=1+bed",
+          "sessions": 23
+        },
+        {
+          "page": "/?project=Diva+At+The+Bay+2&range=3m&layout=1+bed",
+          "sessions": 23
+        },
+        {
+          "page": "/?project=Saadiyat+Grove+-+The+Heart&range=3m&layout=2+beds",
+          "sessions": 23
+        },
+        {
+          "page": "/rental?rsort=median_rent&rdir=desc",
+          "sessions": 23
         }
       ]
     }

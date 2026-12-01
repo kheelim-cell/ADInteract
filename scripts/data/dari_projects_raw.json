@@ -3,6 +3,105 @@
   "parse_errors": 0,
   "projects": [
     {
+      "name": "Ohana Development Manchester City Yas Residences - B",
+      "type": "Plot",
+      "status": "New",
+      "project_number": "20260001579077",
+      "completion_pct": 0,
+      "classification": null,
+      "district": "Al Rahah",
+      "community": "RBE1",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE763/image-galary/final/509042274395108.png"
+    },
+    {
+      "name": "The Canopies Sanctuary",
+      "type": "Building",
+      "status": "New",
+      "project_number": "20260001560715",
+      "completion_pct": 0,
+      "classification": "Mixed use",
+      "district": "Yas Island",
+      "community": "YN2",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE757/image-galary/final/355957526021054.png"
+    },
+    {
+      "name": "Pearl Beach View",
+      "type": "Building",
+      "status": "New",
+      "project_number": "20260001559796",
+      "completion_pct": 13,
+      "classification": "Residential",
+      "district": "Al Rahah",
+      "community": "RBW15",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE758/image-galary/final/742027188940530.png"
+    },
+    {
+      "name": "Fay Hills (Fay Woods)",
+      "type": "Villas",
+      "status": "New",
+      "project_number": "20260001523999",
+      "completion_pct": 0,
+      "classification": "Residential",
+      "district": "Khalifa City",
+      "community": "SE45_03",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE759/image-galary/final/443076562957224.png"
+    },
+    {
+      "name": "Wujod 98",
+      "type": "Building",
+      "status": "New",
+      "project_number": "20260001000459",
+      "completion_pct": 0,
+      "classification": "Mixed use",
+      "district": "Al Shamkhah",
+      "community": "SH36",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE756/image-galary/final/846683520210939.jpeg"
+    },
+    {
+      "name": "Ramhan Marina - The Pier & The Harbor",
+      "type": "Building",
+      "status": "New",
+      "project_number": "20260001495367",
+      "completion_pct": 0,
+      "classification": "Mixed use",
+      "district": "Ramhan Island",
+      "community": "Ramhan Island",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE755/image-galary/final/154487328875005.jpg"
+    },
+    {
+      "name": "Wadeem Gardens",
+      "type": "Plot",
+      "status": "New",
+      "project_number": "20260001493498",
+      "completion_pct": 0,
+      "classification": null,
+      "district": "Al Hidayriyyat",
+      "community": "Al Hidayriyyat Island",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE737/image-galary/final/452018897986006.jpg"
+    },
+    {
+      "name": "Executive Beach Residences",
+      "type": "Building",
+      "status": "New",
+      "project_number": "20260001011706",
+      "completion_pct": 0,
+      "classification": "Residential",
+      "district": "Yas Island",
+      "community": "YS3_06",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE754/image-galary/final/818089674710285.jpg"
+    },
+    {
+      "name": "THE WADI ( PHASE 1 )",
+      "type": "Building",
+      "status": "New",
+      "project_number": "20260001506348",
+      "completion_pct": 0,
+      "classification": "Mixed use",
+      "district": "Al Rahah",
+      "community": "RBE1",
+      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE739/image-galary/final/630112701604866.png"
+    },
+    {
       "name": "Sei Saadiyat 1",
       "type": "Building",
       "status": "New",
@@ -34,105 +133,6 @@
       "district": "Al Rahah",
       "community": "RBE1",
       "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE748/image-galary/final/923186830582086.jpeg"
-    },
-    {
-      "name": "Ohana Development Jacob & Co Beachfront Living - B",
-      "type": "Villas",
-      "status": "New",
-      "project_number": "20260001503214",
-      "completion_pct": 0,
-      "classification": "Residential",
-      "district": "Ghadeer Al Tayr",
-      "community": "Al Jarf",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE749/image-galary/final/908712819581117.png"
-    },
-    {
-      "name": "Ohana Development Manchester City Yas Residences - E",
-      "type": "Plot",
-      "status": "New",
-      "project_number": "20260001530876",
-      "completion_pct": 0,
-      "classification": null,
-      "district": "Al Rahah",
-      "community": "RBE1",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE750/image-galary/final/454699856011890.jpeg"
-    },
-    {
-      "name": "Ohana Development Manchester City Yas Residences - I",
-      "type": "Building",
-      "status": "New",
-      "project_number": "20260000986080",
-      "completion_pct": 0,
-      "classification": "Mixed use",
-      "district": "Al Rahah",
-      "community": "RBE1",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE745/image-galary/final/556315870642095.png"
-    },
-    {
-      "name": "Ohana Real Estate Development & Construction Mansions Phase - 3",
-      "type": "Villas",
-      "status": "New",
-      "project_number": "20250000692065",
-      "completion_pct": 0,
-      "classification": "Residential",
-      "district": "Ghadeer Al Tayr",
-      "community": "Al Jarf",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE746/image-galary/final/367395105883902.jpg"
-    },
-    {
-      "name": "Fay Hills (Fay Valley)",
-      "type": "Villas",
-      "status": "New",
-      "project_number": "20260000925536",
-      "completion_pct": 0,
-      "classification": "Residential",
-      "district": "Khalifa City",
-      "community": "SE45_02",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE700/image-galary/final/349236896588326.jpg"
-    },
-    {
-      "name": "Ohana Development Manchester City Yas Residences - H",
-      "type": "Plot",
-      "status": "New",
-      "project_number": "20260001522567",
-      "completion_pct": 0,
-      "classification": null,
-      "district": "Al Rahah",
-      "community": "RBE1",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE744/image-galary/final/207822174111362.png"
-    },
-    {
-      "name": "Al Ghadeer Parks 2",
-      "type": "Villas",
-      "status": "New",
-      "project_number": "20260001480824",
-      "completion_pct": 0,
-      "classification": "Residential",
-      "district": "Al Layyan",
-      "community": "Seih Al Sedeirah 10",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE732/image-galary/final/953391748991748.png"
-    },
-    {
-      "name": "Yas Canal",
-      "type": "Villas",
-      "status": "New",
-      "project_number": "20260000773844",
-      "completion_pct": 12,
-      "classification": "Residential",
-      "district": "Al Rahah",
-      "community": "RBE1",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE743/image-galary/final/820626145464599.png"
-    },
-    {
-      "name": "Zaitouna Residence",
-      "type": "Building",
-      "status": "New",
-      "project_number": "20260001484664",
-      "completion_pct": 90,
-      "classification": "Mixed use",
-      "district": "Al Shamkhah",
-      "community": "SH36",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE742/image-galary/final/443895237864892.jpeg"
     }
   ]
 }

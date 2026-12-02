@@ -368,19 +368,19 @@
   },
   "Al Maryah Island": {
     "slug": "al-maryah-island",
-    "tx_count_all": 1219,
-    "tx_count_12m": 472,
-    "median_psf": 2525,
-    "p10_psf": 1211,
-    "p90_psf": 5012,
-    "median_price": 2794718,
+    "tx_count_all": 1220,
+    "tx_count_12m": 473,
+    "median_psf": 2527,
+    "p10_psf": 1212,
+    "p90_psf": 5015,
+    "median_price": 2802077,
     "top_layouts": [
       "2 beds",
       "1 bed",
       "studio"
     ],
     "is_12m": true,
-    "last_sale": "2026-11-27"
+    "last_sale": "2026-12-01"
   },
   "Al Mas'Oudi": {
     "slug": "al-masoudi",
@@ -616,9 +616,9 @@
   },
   "Al Reem Island": {
     "slug": "al-reem-island",
-    "tx_count_all": 27941,
-    "tx_count_12m": 7353,
-    "median_psf": 1711,
+    "tx_count_all": 27949,
+    "tx_count_12m": 7361,
+    "median_psf": 1710,
     "p10_psf": 1120,
     "p90_psf": 2184,
     "median_price": 1769000,
@@ -628,7 +628,7 @@
       "studio"
     ],
     "is_12m": true,
-    "last_sale": "2026-11-30"
+    "last_sale": "2026-12-01"
   },
   "Al Sa`Adah": {
     "slug": "al-sa-adah",

@@ -5,16 +5,16 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 0.0,
     "trend_direction": "up",
-    "tx_count_12m": 3927,
+    "tx_count_12m": 3926,
     "median_psf_12m": 1924,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-02T23:27:51.257502+00:00",
+    "computed_at": "2026-12-05T09:54:30.541897+00:00",
     "gec": {
       "total": 82,
       "velocity": {
         "score": 30,
         "max": 30,
-        "velocity_ratio": 3.52
+        "velocity_ratio": 3.42
       },
       "momentum": {
         "score": 20,
@@ -50,7 +50,7 @@
     "tx_count_12m": 448,
     "median_psf_12m": 3972,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-02T23:27:51.787891+00:00",
+    "computed_at": "2026-12-05T09:54:31.321623+00:00",
     "gec": {
       "total": 79,
       "velocity": {
@@ -77,7 +77,7 @@
       "entry": {
         "score": 4,
         "max": 10,
-        "entry_ratio": 0.95
+        "entry_ratio": 0.94
       }
     },
     "score": 79,
@@ -92,7 +92,7 @@
     "tx_count_12m": 32,
     "median_psf_12m": 2366,
     "offplan_pct": 3.1,
-    "computed_at": "2026-12-02T23:27:51.305582+00:00",
+    "computed_at": "2026-12-05T09:54:30.611688+00:00",
     "ys": {
       "total": 63,
       "momentum": {
@@ -131,16 +131,16 @@
     "score_type": "yield_stability",
     "ready_pct_alltime": 95.7,
     "trend_direction": "up",
-    "tx_count_12m": 333,
+    "tx_count_12m": 332,
     "median_psf_12m": 1030,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.472059+00:00",
+    "computed_at": "2026-12-05T09:54:30.862046+00:00",
     "ys": {
-      "total": 60,
+      "total": 59,
       "momentum": {
         "score": 23,
         "max": 30,
-        "pct_change": 23.8,
+        "pct_change": 23.7,
         "direction": "up"
       },
       "yield": {
@@ -149,9 +149,9 @@
         "gross_yield_pct": 5.8
       },
       "liquidity": {
-        "score": 8,
+        "score": 7,
         "max": 20,
-        "recency_ratio": 0.78
+        "recency_ratio": 0.73
       },
       "stability": {
         "score": 8,
@@ -164,7 +164,7 @@
         "ratio": null
       }
     },
-    "score": 60,
+    "score": 59,
     "color": "amber"
   },
   "Madinat Zayed": {
@@ -176,7 +176,7 @@
     "tx_count_12m": 13,
     "median_psf_12m": 290,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.732065+00:00",
+    "computed_at": "2026-12-05T09:54:31.241296+00:00",
     "ys": {
       "total": 59,
       "momentum": {
@@ -209,6 +209,77 @@
     "score": 59,
     "color": "amber"
   },
+  "Al Maryah Island": {
+    "slug": "al-maryah-island",
+    "district_name": "Al Maryah Island",
+    "score_type": "both",
+    "ready_pct_alltime": 44.9,
+    "trend_direction": "up",
+    "tx_count_12m": 471,
+    "median_psf_12m": 2523,
+    "offplan_pct": 68.2,
+    "computed_at": "2026-12-05T09:54:30.708800+00:00",
+    "ys": {
+      "total": 56,
+      "momentum": {
+        "score": 30,
+        "max": 30,
+        "pct_change": 46.7,
+        "direction": "up"
+      },
+      "yield": {
+        "score": 16,
+        "max": 25,
+        "gross_yield_pct": 6.0
+      },
+      "liquidity": {
+        "score": 7,
+        "max": 20,
+        "recency_ratio": 0.66
+      },
+      "stability": {
+        "score": 2,
+        "max": 15,
+        "cov": 0.414
+      },
+      "appreciation": {
+        "score": 1,
+        "max": 10,
+        "ratio": 0.62
+      }
+    },
+    "gec": {
+      "total": 55,
+      "velocity": {
+        "score": 9,
+        "max": 30,
+        "velocity_ratio": 0.95
+      },
+      "momentum": {
+        "score": 25,
+        "max": 25,
+        "pct_change": 78.6,
+        "direction": "up"
+      },
+      "appreciation": {
+        "score": 2,
+        "max": 20,
+        "ratio": 0.62
+      },
+      "developer": {
+        "score": 15,
+        "max": 15,
+        "project_growth_ratio": 1.75
+      },
+      "entry": {
+        "score": 4,
+        "max": 10,
+        "entry_ratio": 0.79
+      }
+    },
+    "score": 56,
+    "color": "amber"
+  },
   "Al Jubail Island": {
     "slug": "al-jubail-island",
     "district_name": "Al Jubail Island",
@@ -218,9 +289,9 @@
     "tx_count_12m": 276,
     "median_psf_12m": 1909,
     "offplan_pct": 61.6,
-    "computed_at": "2026-12-02T23:27:51.294053+00:00",
+    "computed_at": "2026-12-05T09:54:30.594491+00:00",
     "gec": {
-      "total": 58,
+      "total": 55,
       "velocity": {
         "score": 8,
         "max": 30,
@@ -243,125 +314,12 @@
         "project_growth_ratio": 1.2
       },
       "entry": {
-        "score": 10,
-        "max": 10,
-        "entry_ratio": 2.0
-      }
-    },
-    "score": 58,
-    "color": "amber"
-  },
-  "Al Maryah Island": {
-    "slug": "al-maryah-island",
-    "district_name": "Al Maryah Island",
-    "score_type": "both",
-    "ready_pct_alltime": 44.9,
-    "trend_direction": "up",
-    "tx_count_12m": 473,
-    "median_psf_12m": 2527,
-    "offplan_pct": 67.9,
-    "computed_at": "2026-12-02T23:27:51.375239+00:00",
-    "ys": {
-      "total": 56,
-      "momentum": {
-        "score": 30,
-        "max": 30,
-        "pct_change": 47.5,
-        "direction": "up"
-      },
-      "yield": {
-        "score": 16,
-        "max": 25,
-        "gross_yield_pct": 5.9
-      },
-      "liquidity": {
         "score": 7,
-        "max": 20,
-        "recency_ratio": 0.68
-      },
-      "stability": {
-        "score": 2,
-        "max": 15,
-        "cov": 0.414
-      },
-      "appreciation": {
-        "score": 1,
         "max": 10,
-        "ratio": 0.62
+        "entry_ratio": 1.4
       }
     },
-    "gec": {
-      "total": 55,
-      "velocity": {
-        "score": 9,
-        "max": 30,
-        "velocity_ratio": 0.97
-      },
-      "momentum": {
-        "score": 25,
-        "max": 25,
-        "pct_change": 78.6,
-        "direction": "up"
-      },
-      "appreciation": {
-        "score": 2,
-        "max": 20,
-        "ratio": 0.62
-      },
-      "developer": {
-        "score": 15,
-        "max": 15,
-        "project_growth_ratio": 1.75
-      },
-      "entry": {
-        "score": 4,
-        "max": 10,
-        "entry_ratio": 0.82
-      }
-    },
-    "score": 56,
-    "color": "amber"
-  },
-  "Rabdan": {
-    "slug": "rabdan",
-    "district_name": "Rabdan",
-    "score_type": "yield_stability",
-    "ready_pct_alltime": 100.0,
-    "trend_direction": "down",
-    "tx_count_12m": 64,
-    "median_psf_12m": 1092,
-    "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.775605+00:00",
-    "ys": {
-      "total": 56,
-      "momentum": {
-        "score": 13,
-        "max": 30,
-        "pct_change": -4.5,
-        "direction": "down"
-      },
-      "yield": {
-        "score": 16,
-        "max": 25,
-        "gross_yield_pct": 5.4
-      },
-      "liquidity": {
-        "score": 10,
-        "max": 20,
-        "recency_ratio": 1.0
-      },
-      "stability": {
-        "score": 12,
-        "max": 15,
-        "cov": 0.053
-      },
-      "appreciation": {
-        "score": 5,
-        "max": 10,
-        "ratio": null
-      }
-    },
-    "score": 56,
+    "score": 55,
     "color": "amber"
   },
   "Al Layyan": {
@@ -373,7 +331,7 @@
     "tx_count_12m": 921,
     "median_psf_12m": 1444,
     "offplan_pct": 78.4,
-    "computed_at": "2026-12-02T23:27:51.342956+00:00",
+    "computed_at": "2026-12-05T09:54:30.664394+00:00",
     "ys": {
       "total": 53,
       "momentum": {
@@ -390,7 +348,7 @@
       "liquidity": {
         "score": 20,
         "max": 20,
-        "recency_ratio": 13.75
+        "recency_ratio": 13.35
       },
       "stability": {
         "score": 5,
@@ -444,7 +402,7 @@
     "tx_count_12m": 11,
     "median_psf_12m": 881,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.802962+00:00",
+    "computed_at": "2026-12-05T09:54:31.343103+00:00",
     "ys": {
       "total": 55,
       "momentum": {
@@ -477,88 +435,88 @@
     "score": 55,
     "color": "amber"
   },
-  "Al Rahah": {
-    "slug": "al-rahah",
-    "district_name": "Al Rahah",
-    "score_type": "yield_stability",
-    "ready_pct_alltime": 60.9,
+  "Al Bahyah": {
+    "slug": "al-bahyah",
+    "district_name": "Al Bahyah",
+    "score_type": "growth_early_cycle",
+    "ready_pct_alltime": 1.2,
     "trend_direction": "up",
-    "tx_count_12m": 1274,
-    "median_psf_12m": 1975,
-    "offplan_pct": 75.5,
-    "computed_at": "2026-12-02T23:27:51.445737+00:00",
-    "ys": {
-      "total": 53,
-      "momentum": {
-        "score": 24,
+    "tx_count_12m": 786,
+    "median_psf_12m": 1192,
+    "offplan_pct": 99.0,
+    "computed_at": "2026-12-05T09:54:30.466924+00:00",
+    "gec": {
+      "total": 54,
+      "velocity": {
+        "score": 4,
         "max": 30,
-        "pct_change": 25.4,
+        "velocity_ratio": 0.46
+      },
+      "momentum": {
+        "score": 25,
+        "max": 25,
+        "pct_change": 158.0,
         "direction": "up"
       },
-      "yield": {
-        "score": 8,
-        "max": 25,
-        "gross_yield_pct": 3.8
-      },
-      "liquidity": {
-        "score": 14,
-        "max": 20,
-        "recency_ratio": 1.68
-      },
-      "stability": {
-        "score": 5,
-        "max": 15,
-        "cov": 0.243
-      },
       "appreciation": {
-        "score": 2,
-        "max": 10,
-        "ratio": 0.7
-      }
-    },
-    "score": 53,
-    "color": "amber"
-  },
-  "Ghadeer Al Tayr": {
-    "slug": "ghadeer-al-tayr",
-    "district_name": "Ghadeer Al Tayr",
-    "score_type": "growth_early_cycle",
-    "ready_pct_alltime": 2.7,
-    "trend_direction": "down",
-    "tx_count_12m": 349,
-    "median_psf_12m": 1778,
-    "offplan_pct": 97.4,
-    "computed_at": "2026-12-02T23:27:51.669043+00:00",
-    "gec": {
-      "total": 53,
-      "velocity": {
-        "score": 30,
-        "max": 30,
-        "velocity_ratio": 6.71
-      },
-      "momentum": {
-        "score": 4,
-        "max": 25,
-        "pct_change": -24.7,
-        "direction": "down"
-      },
-      "appreciation": {
-        "score": 4,
+        "score": 0,
         "max": 20,
-        "ratio": 0.74
+        "ratio": 0.3
       },
       "developer": {
-        "score": 11,
+        "score": 15,
         "max": 15,
-        "project_growth_ratio": 1.43
+        "project_growth_ratio": 2.0
       },
       "entry": {
-        "score": 4,
+        "score": 10,
         "max": 10,
-        "entry_ratio": 0.91
+        "entry_ratio": 1.55
       }
     },
-    "score": 53,
+    "score": 54,
+    "color": "amber"
+  },
+  "Rabdan": {
+    "slug": "rabdan",
+    "district_name": "Rabdan",
+    "score_type": "yield_stability",
+    "ready_pct_alltime": 100.0,
+    "trend_direction": "down",
+    "tx_count_12m": 64,
+    "median_psf_12m": 1092,
+    "offplan_pct": 0.0,
+    "computed_at": "2026-12-05T09:54:31.304378+00:00",
+    "ys": {
+      "total": 54,
+      "momentum": {
+        "score": 13,
+        "max": 30,
+        "pct_change": -4.5,
+        "direction": "down"
+      },
+      "yield": {
+        "score": 16,
+        "max": 25,
+        "gross_yield_pct": 5.4
+      },
+      "liquidity": {
+        "score": 8,
+        "max": 20,
+        "recency_ratio": 0.76
+      },
+      "stability": {
+        "score": 12,
+        "max": 15,
+        "cov": 0.053
+      },
+      "appreciation": {
+        "score": 5,
+        "max": 10,
+        "ratio": null
+      }
+    },
+    "score": 54,
     "color": "amber"
   },
   "Al Jimi": {
@@ -570,7 +528,7 @@
     "tx_count_12m": 14,
     "median_psf_12m": 353,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.281630+00:00",
+    "computed_at": "2026-12-05T09:54:30.576623+00:00",
     "ys": {
       "total": 52,
       "momentum": {
@@ -603,6 +561,48 @@
     "score": 52,
     "color": "amber"
   },
+  "Al Rahah": {
+    "slug": "al-rahah",
+    "district_name": "Al Rahah",
+    "score_type": "yield_stability",
+    "ready_pct_alltime": 60.9,
+    "trend_direction": "up",
+    "tx_count_12m": 1273,
+    "median_psf_12m": 1976,
+    "offplan_pct": 75.6,
+    "computed_at": "2026-12-05T09:54:30.825727+00:00",
+    "ys": {
+      "total": 52,
+      "momentum": {
+        "score": 24,
+        "max": 30,
+        "pct_change": 25.3,
+        "direction": "up"
+      },
+      "yield": {
+        "score": 8,
+        "max": 25,
+        "gross_yield_pct": 3.8
+      },
+      "liquidity": {
+        "score": 14,
+        "max": 20,
+        "recency_ratio": 1.65
+      },
+      "stability": {
+        "score": 5,
+        "max": 15,
+        "cov": 0.243
+      },
+      "appreciation": {
+        "score": 1,
+        "max": 10,
+        "ratio": 0.7
+      }
+    },
+    "score": 52,
+    "color": "amber"
+  },
   "Al Sa`Adah": {
     "slug": "al-sa-adah",
     "district_name": "Al Sa`Adah",
@@ -612,7 +612,7 @@
     "tx_count_12m": 28,
     "median_psf_12m": 886,
     "offplan_pct": 3.6,
-    "computed_at": "2026-12-02T23:27:51.522719+00:00",
+    "computed_at": "2026-12-05T09:54:30.939902+00:00",
     "ys": {
       "total": 52,
       "momentum": {
@@ -645,43 +645,43 @@
     "score": 52,
     "color": "amber"
   },
-  "Al Bahyah": {
-    "slug": "al-bahyah",
-    "district_name": "Al Bahyah",
+  "Ghadeer Al Tayr": {
+    "slug": "ghadeer-al-tayr",
+    "district_name": "Ghadeer Al Tayr",
     "score_type": "growth_early_cycle",
-    "ready_pct_alltime": 1.2,
-    "trend_direction": "up",
-    "tx_count_12m": 809,
-    "median_psf_12m": 1187,
-    "offplan_pct": 98.9,
-    "computed_at": "2026-12-02T23:27:51.204082+00:00",
+    "ready_pct_alltime": 2.7,
+    "trend_direction": "down",
+    "tx_count_12m": 349,
+    "median_psf_12m": 1778,
+    "offplan_pct": 97.4,
+    "computed_at": "2026-12-05T09:54:31.146906+00:00",
     "gec": {
       "total": 51,
       "velocity": {
-        "score": 4,
+        "score": 30,
         "max": 30,
-        "velocity_ratio": 0.47
+        "velocity_ratio": 6.71
       },
       "momentum": {
-        "score": 25,
+        "score": 4,
         "max": 25,
-        "pct_change": 156.1,
-        "direction": "up"
+        "pct_change": -24.7,
+        "direction": "down"
       },
       "appreciation": {
-        "score": 0,
+        "score": 4,
         "max": 20,
-        "ratio": 0.29
+        "ratio": 0.74
       },
       "developer": {
-        "score": 15,
+        "score": 11,
         "max": 15,
-        "project_growth_ratio": 2.0
+        "project_growth_ratio": 1.43
       },
       "entry": {
-        "score": 7,
+        "score": 2,
         "max": 10,
-        "entry_ratio": 1.4
+        "entry_ratio": 0.52
       }
     },
     "score": 51,
@@ -696,9 +696,9 @@
     "tx_count_12m": 18,
     "median_psf_12m": 1129,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.398335+00:00",
+    "computed_at": "2026-12-05T09:54:30.742195+00:00",
     "ys": {
-      "total": 51,
+      "total": 49,
       "momentum": {
         "score": 6,
         "max": 30,
@@ -711,9 +711,9 @@
         "gross_yield_pct": 6.4
       },
       "liquidity": {
-        "score": 13,
+        "score": 11,
         "max": 20,
-        "recency_ratio": 1.5
+        "recency_ratio": 1.15
       },
       "stability": {
         "score": 5,
@@ -726,8 +726,8 @@
         "ratio": null
       }
     },
-    "score": 51,
-    "color": "amber"
+    "score": 49,
+    "color": "red"
   },
   "Al Reem Island": {
     "slug": "al-reem-island",
@@ -735,16 +735,16 @@
     "score_type": "both",
     "ready_pct_alltime": 50.9,
     "trend_direction": "up",
-    "tx_count_12m": 7361,
-    "median_psf_12m": 1710,
-    "offplan_pct": 72.7,
-    "computed_at": "2026-12-02T23:27:51.496411+00:00",
+    "tx_count_12m": 7339,
+    "median_psf_12m": 1712,
+    "offplan_pct": 72.8,
+    "computed_at": "2026-12-05T09:54:30.892551+00:00",
     "ys": {
       "total": 49,
       "momentum": {
         "score": 19,
         "max": 30,
-        "pct_change": 12.0,
+        "pct_change": 12.1,
         "direction": "up"
       },
       "yield": {
@@ -755,7 +755,7 @@
       "liquidity": {
         "score": 7,
         "max": 20,
-        "recency_ratio": 0.67
+        "recency_ratio": 0.66
       },
       "stability": {
         "score": 5,
@@ -765,26 +765,26 @@
       "appreciation": {
         "score": 2,
         "max": 10,
-        "ratio": 0.73
+        "ratio": 0.74
       }
     },
     "gec": {
-      "total": 45,
+      "total": 44,
       "velocity": {
-        "score": 10,
+        "score": 9,
         "max": 30,
-        "velocity_ratio": 1.06
+        "velocity_ratio": 0.99
       },
       "momentum": {
         "score": 18,
         "max": 25,
-        "pct_change": 18.8,
+        "pct_change": 18.9,
         "direction": "up"
       },
       "appreciation": {
         "score": 4,
         "max": 20,
-        "ratio": 0.73
+        "ratio": 0.74
       },
       "developer": {
         "score": 11,
@@ -794,7 +794,7 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.73
+        "entry_ratio": 0.72
       }
     },
     "score": 49,
@@ -806,21 +806,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 31.4,
     "trend_direction": "up",
-    "tx_count_12m": 1098,
+    "tx_count_12m": 1095,
     "median_psf_12m": 1276,
-    "offplan_pct": 80.8,
-    "computed_at": "2026-12-02T23:27:51.708806+00:00",
+    "offplan_pct": 80.9,
+    "computed_at": "2026-12-05T09:54:31.207578+00:00",
     "gec": {
-      "total": 48,
+      "total": 47,
       "velocity": {
-        "score": 11,
+        "score": 10,
         "max": 30,
-        "velocity_ratio": 1.11
+        "velocity_ratio": 1.04
       },
       "momentum": {
         "score": 14,
         "max": 25,
-        "pct_change": 6.7,
+        "pct_change": 6.9,
         "direction": "up"
       },
       "appreciation": {
@@ -836,10 +836,10 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.74
+        "entry_ratio": 0.75
       }
     },
-    "score": 48,
+    "score": 47,
     "color": "red"
   },
   "Yas Island": {
@@ -848,21 +848,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 15.1,
     "trend_direction": "up",
-    "tx_count_12m": 4658,
-    "median_psf_12m": 2262,
-    "offplan_pct": 88.8,
-    "computed_at": "2026-12-02T23:27:51.840533+00:00",
+    "tx_count_12m": 4615,
+    "median_psf_12m": 2265,
+    "offplan_pct": 88.7,
+    "computed_at": "2026-12-05T09:54:31.393360+00:00",
     "gec": {
-      "total": 48,
+      "total": 47,
       "velocity": {
-        "score": 8,
+        "score": 7,
         "max": 30,
-        "velocity_ratio": 0.82
+        "velocity_ratio": 0.76
       },
       "momentum": {
         "score": 22,
         "max": 25,
-        "pct_change": 32.0,
+        "pct_change": 32.4,
         "direction": "up"
       },
       "appreciation": {
@@ -881,48 +881,6 @@
         "entry_ratio": 0.42
       }
     },
-    "score": 48,
-    "color": "red"
-  },
-  "Central District": {
-    "slug": "central-district",
-    "district_name": "Central District",
-    "score_type": "yield_stability",
-    "ready_pct_alltime": 100.0,
-    "trend_direction": "up",
-    "tx_count_12m": 12,
-    "median_psf_12m": 316,
-    "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.634608+00:00",
-    "ys": {
-      "total": 47,
-      "momentum": {
-        "score": 20,
-        "max": 30,
-        "pct_change": 13.5,
-        "direction": "up"
-      },
-      "yield": {
-        "score": 12,
-        "max": 25,
-        "gross_yield_pct": null
-      },
-      "liquidity": {
-        "score": 3,
-        "max": 20,
-        "recency_ratio": 0.27
-      },
-      "stability": {
-        "score": 7,
-        "max": 15,
-        "cov": null
-      },
-      "appreciation": {
-        "score": 5,
-        "max": 10,
-        "ratio": null
-      }
-    },
     "score": 47,
     "color": "red"
   },
@@ -932,21 +890,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 18.2,
     "trend_direction": "up",
-    "tx_count_12m": 2354,
-    "median_psf_12m": 3284,
+    "tx_count_12m": 2356,
+    "median_psf_12m": 3281,
     "offplan_pct": 84.6,
-    "computed_at": "2026-12-02T23:27:51.539388+00:00",
+    "computed_at": "2026-12-05T09:54:30.962445+00:00",
     "gec": {
       "total": 46,
       "velocity": {
         "score": 8,
         "max": 30,
-        "velocity_ratio": 0.89
+        "velocity_ratio": 0.88
       },
       "momentum": {
         "score": 25,
         "max": 25,
-        "pct_change": 45.5,
+        "pct_change": 45.4,
         "direction": "up"
       },
       "appreciation": {
@@ -977,13 +935,13 @@
     "tx_count_12m": 900,
     "median_psf_12m": 1258,
     "offplan_pct": 70.8,
-    "computed_at": "2026-12-02T23:27:51.584075+00:00",
+    "computed_at": "2026-12-05T09:54:31.023942+00:00",
     "gec": {
       "total": 46,
       "velocity": {
         "score": 9,
         "max": 30,
-        "velocity_ratio": 0.96
+        "velocity_ratio": 0.95
       },
       "momentum": {
         "score": 14,
@@ -1004,49 +962,49 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.34
+        "entry_ratio": 0.31
       }
     },
     "score": 46,
     "color": "red"
   },
-  "Bani Yas": {
-    "slug": "bani-yas",
-    "district_name": "Bani Yas",
+  "Central District": {
+    "slug": "central-district",
+    "district_name": "Central District",
     "score_type": "yield_stability",
-    "ready_pct_alltime": 64.8,
+    "ready_pct_alltime": 100.0,
     "trend_direction": "up",
-    "tx_count_12m": 158,
-    "median_psf_12m": 1137,
-    "offplan_pct": 73.4,
-    "computed_at": "2026-12-02T23:27:51.622333+00:00",
+    "tx_count_12m": 12,
+    "median_psf_12m": 316,
+    "offplan_pct": 0.0,
+    "computed_at": "2026-12-05T09:54:31.095769+00:00",
     "ys": {
       "total": 44,
       "momentum": {
-        "score": 16,
+        "score": 20,
         "max": 30,
-        "pct_change": 4.1,
+        "pct_change": 13.5,
         "direction": "up"
       },
       "yield": {
-        "score": 16,
+        "score": 12,
         "max": 25,
-        "gross_yield_pct": 5.0
+        "gross_yield_pct": null
       },
       "liquidity": {
-        "score": 6,
+        "score": 0,
         "max": 20,
-        "recency_ratio": 0.59
+        "recency_ratio": 0.0
       },
       "stability": {
-        "score": 5,
+        "score": 7,
         "max": 15,
-        "cov": 0.265
+        "cov": null
       },
       "appreciation": {
-        "score": 1,
+        "score": 5,
         "max": 10,
-        "ratio": 0.69
+        "ratio": null
       }
     },
     "score": 44,
@@ -1058,21 +1016,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 0.0,
     "trend_direction": "up",
-    "tx_count_12m": 254,
-    "median_psf_12m": 2234,
+    "tx_count_12m": 250,
+    "median_psf_12m": 2238,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-02T23:27:51.680823+00:00",
+    "computed_at": "2026-12-05T09:54:31.165283+00:00",
     "gec": {
       "total": 44,
       "velocity": {
         "score": 1,
         "max": 30,
-        "velocity_ratio": 0.16
+        "velocity_ratio": 0.15
       },
       "momentum": {
         "score": 16,
         "max": 25,
-        "pct_change": 14.2,
+        "pct_change": 14.4,
         "direction": "up"
       },
       "appreciation": {
@@ -1088,10 +1046,52 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.48
+        "entry_ratio": 0.47
       }
     },
     "score": 44,
+    "color": "red"
+  },
+  "Bani Yas": {
+    "slug": "bani-yas",
+    "district_name": "Bani Yas",
+    "score_type": "yield_stability",
+    "ready_pct_alltime": 64.8,
+    "trend_direction": "up",
+    "tx_count_12m": 158,
+    "median_psf_12m": 1137,
+    "offplan_pct": 73.4,
+    "computed_at": "2026-12-05T09:54:31.078040+00:00",
+    "ys": {
+      "total": 43,
+      "momentum": {
+        "score": 16,
+        "max": 30,
+        "pct_change": 4.1,
+        "direction": "up"
+      },
+      "yield": {
+        "score": 16,
+        "max": 25,
+        "gross_yield_pct": 5.0
+      },
+      "liquidity": {
+        "score": 5,
+        "max": 20,
+        "recency_ratio": 0.46
+      },
+      "stability": {
+        "score": 5,
+        "max": 15,
+        "cov": 0.265
+      },
+      "appreciation": {
+        "score": 1,
+        "max": 10,
+        "ratio": 0.69
+      }
+    },
+    "score": 43,
     "color": "red"
   },
   "Al Bateen": {
@@ -1103,7 +1103,7 @@
     "tx_count_12m": 11,
     "median_psf_12m": 744,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.216492+00:00",
+    "computed_at": "2026-12-05T09:54:30.484184+00:00",
     "ys": {
       "total": 42,
       "momentum": {
@@ -1145,7 +1145,7 @@
     "tx_count_12m": 15,
     "median_psf_12m": 615,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.855745+00:00",
+    "computed_at": "2026-12-05T09:54:31.413895+00:00",
     "ys": {
       "total": 42,
       "momentum": {
@@ -1178,48 +1178,6 @@
     "score": 42,
     "color": "red"
   },
-  "Zayed City": {
-    "slug": "zayed-city",
-    "district_name": "Zayed City",
-    "score_type": "growth_early_cycle",
-    "ready_pct_alltime": 2.6,
-    "trend_direction": "up",
-    "tx_count_12m": 976,
-    "median_psf_12m": 1516,
-    "offplan_pct": 93.1,
-    "computed_at": "2026-12-02T23:27:51.869618+00:00",
-    "gec": {
-      "total": 39,
-      "velocity": {
-        "score": 5,
-        "max": 30,
-        "velocity_ratio": 0.57
-      },
-      "momentum": {
-        "score": 13,
-        "max": 25,
-        "pct_change": 4.6,
-        "direction": "up"
-      },
-      "appreciation": {
-        "score": 6,
-        "max": 20,
-        "ratio": 0.83
-      },
-      "developer": {
-        "score": 11,
-        "max": 15,
-        "project_growth_ratio": 1.22
-      },
-      "entry": {
-        "score": 4,
-        "max": 10,
-        "entry_ratio": 0.84
-      }
-    },
-    "score": 39,
-    "color": "red"
-  },
   "Al Samhah": {
     "slug": "al-samhah",
     "district_name": "Al Samhah",
@@ -1229,7 +1187,7 @@
     "tx_count_12m": 106,
     "median_psf_12m": 1361,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.564185+00:00",
+    "computed_at": "2026-12-05T09:54:30.996818+00:00",
     "gec": {
       "total": 37,
       "velocity": {
@@ -1262,58 +1220,16 @@
     "score": 37,
     "color": "red"
   },
-  "Mohamed Bin Zayed City": {
-    "slug": "mohamed-bin-zayed-city",
-    "district_name": "Mohamed Bin Zayed City",
-    "score_type": "yield_stability",
-    "ready_pct_alltime": 97.2,
-    "trend_direction": "down",
-    "tx_count_12m": 19,
-    "median_psf_12m": 386,
-    "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.749683+00:00",
-    "ys": {
-      "total": 37,
-      "momentum": {
-        "score": 3,
-        "max": 30,
-        "pct_change": -29.6,
-        "direction": "down"
-      },
-      "yield": {
-        "score": 12,
-        "max": 25,
-        "gross_yield_pct": null
-      },
-      "liquidity": {
-        "score": 12,
-        "max": 20,
-        "recency_ratio": 1.38
-      },
-      "stability": {
-        "score": 5,
-        "max": 15,
-        "cov": 0.289
-      },
-      "appreciation": {
-        "score": 5,
-        "max": 10,
-        "ratio": null
-      }
-    },
-    "score": 37,
-    "color": "red"
-  },
   "Fahid Island": {
     "slug": "fahid-island",
     "district_name": "Fahid Island",
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 0.0,
     "trend_direction": "up",
-    "tx_count_12m": 552,
-    "median_psf_12m": 3730,
+    "tx_count_12m": 551,
+    "median_psf_12m": 3729,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-02T23:27:51.653477+00:00",
+    "computed_at": "2026-12-05T09:54:31.122781+00:00",
     "gec": {
       "total": 35,
       "velocity": {
@@ -1346,22 +1262,22 @@
     "score": 35,
     "color": "red"
   },
-  "Al Khibeesi": {
-    "slug": "al-khibeesi",
-    "district_name": "Al Khibeesi",
+  "Mohamed Bin Zayed City": {
+    "slug": "mohamed-bin-zayed-city",
+    "district_name": "Mohamed Bin Zayed City",
     "score_type": "yield_stability",
-    "ready_pct_alltime": 100.0,
+    "ready_pct_alltime": 97.2,
     "trend_direction": "down",
-    "tx_count_12m": 43,
-    "median_psf_12m": 389,
+    "tx_count_12m": 19,
+    "median_psf_12m": 386,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.329575+00:00",
+    "computed_at": "2026-12-05T09:54:31.266989+00:00",
     "ys": {
-      "total": 27,
+      "total": 35,
       "momentum": {
-        "score": 0,
+        "score": 3,
         "max": 30,
-        "pct_change": -75.5,
+        "pct_change": -29.6,
         "direction": "down"
       },
       "yield": {
@@ -1370,14 +1286,14 @@
         "gross_yield_pct": null
       },
       "liquidity": {
-        "score": 8,
+        "score": 10,
         "max": 20,
-        "recency_ratio": 0.79
+        "recency_ratio": 1.07
       },
       "stability": {
-        "score": 2,
+        "score": 5,
         "max": 15,
-        "cov": 0.943
+        "cov": 0.289
       },
       "appreciation": {
         "score": 5,
@@ -1385,7 +1301,49 @@
         "ratio": null
       }
     },
-    "score": 27,
+    "score": 35,
+    "color": "red"
+  },
+  "Zayed City": {
+    "slug": "zayed-city",
+    "district_name": "Zayed City",
+    "score_type": "growth_early_cycle",
+    "ready_pct_alltime": 2.6,
+    "trend_direction": "up",
+    "tx_count_12m": 975,
+    "median_psf_12m": 1516,
+    "offplan_pct": 93.2,
+    "computed_at": "2026-12-05T09:54:31.432963+00:00",
+    "gec": {
+      "total": 35,
+      "velocity": {
+        "score": 3,
+        "max": 30,
+        "velocity_ratio": 0.39
+      },
+      "momentum": {
+        "score": 13,
+        "max": 25,
+        "pct_change": 4.6,
+        "direction": "up"
+      },
+      "appreciation": {
+        "score": 6,
+        "max": 20,
+        "ratio": 0.83
+      },
+      "developer": {
+        "score": 11,
+        "max": 15,
+        "project_growth_ratio": 1.22
+      },
+      "entry": {
+        "score": 2,
+        "max": 10,
+        "entry_ratio": 0.75
+      }
+    },
+    "score": 35,
     "color": "red"
   },
   "Madinat Al Riyad": {
@@ -1397,7 +1355,7 @@
     "tx_count_12m": 23,
     "median_psf_12m": 698,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-02T23:27:51.720883+00:00",
+    "computed_at": "2026-12-05T09:54:31.225308+00:00",
     "ys": {
       "total": 26,
       "momentum": {
@@ -1428,6 +1386,48 @@
       }
     },
     "score": 26,
+    "color": "red"
+  },
+  "Al Khibeesi": {
+    "slug": "al-khibeesi",
+    "district_name": "Al Khibeesi",
+    "score_type": "yield_stability",
+    "ready_pct_alltime": 100.0,
+    "trend_direction": "down",
+    "tx_count_12m": 43,
+    "median_psf_12m": 389,
+    "offplan_pct": 0.0,
+    "computed_at": "2026-12-05T09:54:30.645712+00:00",
+    "ys": {
+      "total": 24,
+      "momentum": {
+        "score": 0,
+        "max": 30,
+        "pct_change": -75.5,
+        "direction": "down"
+      },
+      "yield": {
+        "score": 12,
+        "max": 25,
+        "gross_yield_pct": null
+      },
+      "liquidity": {
+        "score": 5,
+        "max": 20,
+        "recency_ratio": 0.49
+      },
+      "stability": {
+        "score": 2,
+        "max": 15,
+        "cov": 0.943
+      },
+      "appreciation": {
+        "score": 5,
+        "max": 10,
+        "ratio": null
+      }
+    },
+    "score": 24,
     "color": "red"
   }
 }

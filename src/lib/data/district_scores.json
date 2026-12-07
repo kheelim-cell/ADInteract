@@ -5,21 +5,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 0.0,
     "trend_direction": "up",
-    "tx_count_12m": 3926,
+    "tx_count_12m": 3821,
     "median_psf_12m": 1924,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-06T09:34:15.847670+00:00",
+    "computed_at": "2026-12-07T10:38:15.841409+00:00",
     "gec": {
-      "total": 82,
+      "total": 79,
       "velocity": {
-        "score": 30,
+        "score": 28,
         "max": 30,
-        "velocity_ratio": 3.42
+        "velocity_ratio": 2.88
       },
       "momentum": {
-        "score": 20,
+        "score": 19,
         "max": 25,
-        "pct_change": 25.2,
+        "pct_change": 22.2,
         "direction": "up"
       },
       "appreciation": {
@@ -35,10 +35,10 @@
       "entry": {
         "score": 7,
         "max": 10,
-        "entry_ratio": 1.33
+        "entry_ratio": 1.39
       }
     },
-    "score": 82,
+    "score": 79,
     "color": "green"
   },
   "Ramhan Island": {
@@ -47,21 +47,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 0.0,
     "trend_direction": "up",
-    "tx_count_12m": 448,
-    "median_psf_12m": 3972,
+    "tx_count_12m": 441,
+    "median_psf_12m": 3968,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-06T09:34:16.615088+00:00",
+    "computed_at": "2026-12-07T10:38:16.215119+00:00",
     "gec": {
-      "total": 79,
+      "total": 77,
       "velocity": {
         "score": 30,
         "max": 30,
-        "velocity_ratio": 4.84
+        "velocity_ratio": 4.24
       },
       "momentum": {
-        "score": 20,
+        "score": 18,
         "max": 25,
-        "pct_change": 25.3,
+        "pct_change": 20.7,
         "direction": "up"
       },
       "appreciation": {
@@ -77,10 +77,10 @@
       "entry": {
         "score": 4,
         "max": 10,
-        "entry_ratio": 0.94
+        "entry_ratio": 0.96
       }
     },
-    "score": 79,
+    "score": 77,
     "color": "green"
   },
   "Al Kasir": {
@@ -92,7 +92,7 @@
     "tx_count_12m": 32,
     "median_psf_12m": 2366,
     "offplan_pct": 3.1,
-    "computed_at": "2026-12-06T09:34:15.918401+00:00",
+    "computed_at": "2026-12-07T10:38:15.875024+00:00",
     "ys": {
       "total": 63,
       "momentum": {
@@ -131,10 +131,10 @@
     "score_type": "yield_stability",
     "ready_pct_alltime": 95.7,
     "trend_direction": "up",
-    "tx_count_12m": 332,
+    "tx_count_12m": 329,
     "median_psf_12m": 1030,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.157928+00:00",
+    "computed_at": "2026-12-07T10:38:15.990876+00:00",
     "ys": {
       "total": 59,
       "momentum": {
@@ -151,7 +151,7 @@
       "liquidity": {
         "score": 7,
         "max": 20,
-        "recency_ratio": 0.73
+        "recency_ratio": 0.72
       },
       "stability": {
         "score": 8,
@@ -176,7 +176,7 @@
     "tx_count_12m": 13,
     "median_psf_12m": 290,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.531897+00:00",
+    "computed_at": "2026-12-07T10:38:16.174885+00:00",
     "ys": {
       "total": 59,
       "momentum": {
@@ -215,16 +215,16 @@
     "score_type": "both",
     "ready_pct_alltime": 44.9,
     "trend_direction": "up",
-    "tx_count_12m": 471,
-    "median_psf_12m": 2523,
-    "offplan_pct": 68.2,
-    "computed_at": "2026-12-06T09:34:16.019222+00:00",
+    "tx_count_12m": 465,
+    "median_psf_12m": 2514,
+    "offplan_pct": 68.6,
+    "computed_at": "2026-12-07T10:38:15.923246+00:00",
     "ys": {
       "total": 56,
       "momentum": {
         "score": 30,
         "max": 30,
-        "pct_change": 46.7,
+        "pct_change": 45.3,
         "direction": "up"
       },
       "yield": {
@@ -235,7 +235,7 @@
       "liquidity": {
         "score": 7,
         "max": 20,
-        "recency_ratio": 0.66
+        "recency_ratio": 0.67
       },
       "stability": {
         "score": 2,
@@ -249,16 +249,16 @@
       }
     },
     "gec": {
-      "total": 55,
+      "total": 51,
       "velocity": {
         "score": 9,
         "max": 30,
-        "velocity_ratio": 0.95
+        "velocity_ratio": 0.94
       },
       "momentum": {
         "score": 25,
         "max": 25,
-        "pct_change": 78.6,
+        "pct_change": 73.4,
         "direction": "up"
       },
       "appreciation": {
@@ -267,14 +267,14 @@
         "ratio": 0.62
       },
       "developer": {
-        "score": 15,
+        "score": 11,
         "max": 15,
-        "project_growth_ratio": 1.75
+        "project_growth_ratio": 1.4
       },
       "entry": {
         "score": 4,
         "max": 10,
-        "entry_ratio": 0.79
+        "entry_ratio": 0.8
       }
     },
     "score": 56,
@@ -286,10 +286,10 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 9.5,
     "trend_direction": "up",
-    "tx_count_12m": 276,
-    "median_psf_12m": 1909,
-    "offplan_pct": 61.6,
-    "computed_at": "2026-12-06T09:34:15.900760+00:00",
+    "tx_count_12m": 274,
+    "median_psf_12m": 1899,
+    "offplan_pct": 62.0,
+    "computed_at": "2026-12-07T10:38:15.866709+00:00",
     "gec": {
       "total": 55,
       "velocity": {
@@ -306,7 +306,7 @@
       "appreciation": {
         "score": 14,
         "max": 20,
-        "ratio": 1.21
+        "ratio": 1.2
       },
       "developer": {
         "score": 11,
@@ -328,16 +328,16 @@
     "score_type": "both",
     "ready_pct_alltime": 49.0,
     "trend_direction": "up",
-    "tx_count_12m": 921,
+    "tx_count_12m": 919,
     "median_psf_12m": 1444,
-    "offplan_pct": 78.4,
-    "computed_at": "2026-12-06T09:34:15.973454+00:00",
+    "offplan_pct": 78.6,
+    "computed_at": "2026-12-07T10:38:15.900765+00:00",
     "ys": {
       "total": 53,
       "momentum": {
         "score": 19,
         "max": 30,
-        "pct_change": 13.1,
+        "pct_change": 12.9,
         "direction": "up"
       },
       "yield": {
@@ -348,12 +348,12 @@
       "liquidity": {
         "score": 20,
         "max": 20,
-        "recency_ratio": 13.35
+        "recency_ratio": 13.41
       },
       "stability": {
         "score": 5,
         "max": 15,
-        "cov": 0.239
+        "cov": 0.238
       },
       "appreciation": {
         "score": 1,
@@ -402,7 +402,7 @@
     "tx_count_12m": 11,
     "median_psf_12m": 881,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.637927+00:00",
+    "computed_at": "2026-12-07T10:38:16.225882+00:00",
     "ys": {
       "total": 55,
       "momentum": {
@@ -441,21 +441,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 1.2,
     "trend_direction": "up",
-    "tx_count_12m": 786,
-    "median_psf_12m": 1192,
-    "offplan_pct": 99.0,
-    "computed_at": "2026-12-06T09:34:15.771817+00:00",
+    "tx_count_12m": 752,
+    "median_psf_12m": 1193,
+    "offplan_pct": 98.9,
+    "computed_at": "2026-12-07T10:38:15.804421+00:00",
     "gec": {
       "total": 54,
       "velocity": {
         "score": 4,
         "max": 30,
-        "velocity_ratio": 0.46
+        "velocity_ratio": 0.45
       },
       "momentum": {
         "score": 25,
         "max": 25,
-        "pct_change": 158.0,
+        "pct_change": 157.7,
         "direction": "up"
       },
       "appreciation": {
@@ -471,7 +471,7 @@
       "entry": {
         "score": 10,
         "max": 10,
-        "entry_ratio": 1.55
+        "entry_ratio": 1.66
       }
     },
     "score": 54,
@@ -486,7 +486,7 @@
     "tx_count_12m": 64,
     "median_psf_12m": 1092,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.596709+00:00",
+    "computed_at": "2026-12-07T10:38:16.206030+00:00",
     "ys": {
       "total": 54,
       "momentum": {
@@ -528,7 +528,7 @@
     "tx_count_12m": 14,
     "median_psf_12m": 353,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:15.882276+00:00",
+    "computed_at": "2026-12-07T10:38:15.857605+00:00",
     "ys": {
       "total": 52,
       "momentum": {
@@ -567,27 +567,27 @@
     "score_type": "yield_stability",
     "ready_pct_alltime": 60.9,
     "trend_direction": "up",
-    "tx_count_12m": 1273,
-    "median_psf_12m": 1976,
-    "offplan_pct": 75.6,
-    "computed_at": "2026-12-06T09:34:16.120738+00:00",
+    "tx_count_12m": 1238,
+    "median_psf_12m": 1984,
+    "offplan_pct": 75.1,
+    "computed_at": "2026-12-07T10:38:15.972511+00:00",
     "ys": {
       "total": 52,
       "momentum": {
         "score": 24,
         "max": 30,
-        "pct_change": 25.3,
+        "pct_change": 25.2,
         "direction": "up"
       },
       "yield": {
         "score": 8,
         "max": 25,
-        "gross_yield_pct": 3.8
+        "gross_yield_pct": 3.7
       },
       "liquidity": {
         "score": 14,
         "max": 20,
-        "recency_ratio": 1.65
+        "recency_ratio": 1.71
       },
       "stability": {
         "score": 5,
@@ -597,7 +597,7 @@
       "appreciation": {
         "score": 1,
         "max": 10,
-        "ratio": 0.7
+        "ratio": 0.69
       }
     },
     "score": 52,
@@ -612,7 +612,7 @@
     "tx_count_12m": 28,
     "median_psf_12m": 886,
     "offplan_pct": 3.6,
-    "computed_at": "2026-12-06T09:34:16.224408+00:00",
+    "computed_at": "2026-12-07T10:38:16.025643+00:00",
     "ys": {
       "total": 52,
       "momentum": {
@@ -634,7 +634,7 @@
       "stability": {
         "score": 5,
         "max": 15,
-        "cov": 0.219
+        "cov": 0.231
       },
       "appreciation": {
         "score": 5,
@@ -651,27 +651,27 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 2.7,
     "trend_direction": "down",
-    "tx_count_12m": 349,
+    "tx_count_12m": 348,
     "median_psf_12m": 1778,
     "offplan_pct": 97.4,
-    "computed_at": "2026-12-06T09:34:16.437353+00:00",
+    "computed_at": "2026-12-07T10:38:16.130368+00:00",
     "gec": {
       "total": 51,
       "velocity": {
         "score": 30,
         "max": 30,
-        "velocity_ratio": 6.71
+        "velocity_ratio": 6.68
       },
       "momentum": {
         "score": 4,
         "max": 25,
-        "pct_change": -24.7,
+        "pct_change": -25.0,
         "direction": "down"
       },
       "appreciation": {
         "score": 4,
         "max": 20,
-        "ratio": 0.74
+        "ratio": 0.75
       },
       "developer": {
         "score": 11,
@@ -681,7 +681,7 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.52
+        "entry_ratio": 0.49
       }
     },
     "score": 51,
@@ -696,7 +696,7 @@
     "tx_count_12m": 18,
     "median_psf_12m": 1129,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.053495+00:00",
+    "computed_at": "2026-12-07T10:38:15.939515+00:00",
     "ys": {
       "total": 49,
       "momentum": {
@@ -735,16 +735,16 @@
     "score_type": "both",
     "ready_pct_alltime": 50.9,
     "trend_direction": "up",
-    "tx_count_12m": 7339,
-    "median_psf_12m": 1712,
+    "tx_count_12m": 7315,
+    "median_psf_12m": 1715,
     "offplan_pct": 72.8,
-    "computed_at": "2026-12-06T09:34:16.189463+00:00",
+    "computed_at": "2026-12-07T10:38:16.007612+00:00",
     "ys": {
       "total": 49,
       "momentum": {
         "score": 19,
         "max": 30,
-        "pct_change": 12.1,
+        "pct_change": 11.7,
         "direction": "up"
       },
       "yield": {
@@ -760,12 +760,12 @@
       "stability": {
         "score": 5,
         "max": 15,
-        "cov": 0.201
+        "cov": 0.213
       },
       "appreciation": {
         "score": 2,
         "max": 10,
-        "ratio": 0.74
+        "ratio": 0.73
       }
     },
     "gec": {
@@ -773,7 +773,7 @@
       "velocity": {
         "score": 9,
         "max": 30,
-        "velocity_ratio": 0.99
+        "velocity_ratio": 0.93
       },
       "momentum": {
         "score": 18,
@@ -784,7 +784,7 @@
       "appreciation": {
         "score": 4,
         "max": 20,
-        "ratio": 0.74
+        "ratio": 0.73
       },
       "developer": {
         "score": 11,
@@ -806,27 +806,27 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 31.4,
     "trend_direction": "up",
-    "tx_count_12m": 1095,
-    "median_psf_12m": 1276,
+    "tx_count_12m": 1080,
+    "median_psf_12m": 1267,
     "offplan_pct": 80.9,
-    "computed_at": "2026-12-06T09:34:16.496982+00:00",
+    "computed_at": "2026-12-07T10:38:16.158343+00:00",
     "gec": {
-      "total": 47,
+      "total": 48,
       "velocity": {
-        "score": 10,
+        "score": 9,
         "max": 30,
-        "velocity_ratio": 1.04
+        "velocity_ratio": 0.97
       },
       "momentum": {
         "score": 14,
         "max": 25,
-        "pct_change": 6.9,
+        "pct_change": 5.2,
         "direction": "up"
       },
       "appreciation": {
         "score": 10,
         "max": 20,
-        "ratio": 1.04
+        "ratio": 1.05
       },
       "developer": {
         "score": 11,
@@ -834,12 +834,12 @@
         "project_growth_ratio": 1.17
       },
       "entry": {
-        "score": 2,
+        "score": 4,
         "max": 10,
-        "entry_ratio": 0.75
+        "entry_ratio": 0.77
       }
     },
-    "score": 47,
+    "score": 48,
     "color": "red"
   },
   "Yas Island": {
@@ -848,16 +848,16 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 15.1,
     "trend_direction": "up",
-    "tx_count_12m": 4615,
-    "median_psf_12m": 2265,
-    "offplan_pct": 88.7,
-    "computed_at": "2026-12-06T09:34:16.688147+00:00",
+    "tx_count_12m": 4605,
+    "median_psf_12m": 2266,
+    "offplan_pct": 88.8,
+    "computed_at": "2026-12-07T10:38:16.252521+00:00",
     "gec": {
       "total": 47,
       "velocity": {
         "score": 7,
         "max": 30,
-        "velocity_ratio": 0.76
+        "velocity_ratio": 0.74
       },
       "momentum": {
         "score": 22,
@@ -878,7 +878,7 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.42
+        "entry_ratio": 0.41
       }
     },
     "score": 47,
@@ -890,21 +890,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 18.2,
     "trend_direction": "up",
-    "tx_count_12m": 2356,
-    "median_psf_12m": 3281,
-    "offplan_pct": 84.6,
-    "computed_at": "2026-12-06T09:34:16.246848+00:00",
+    "tx_count_12m": 2355,
+    "median_psf_12m": 3279,
+    "offplan_pct": 84.7,
+    "computed_at": "2026-12-07T10:38:16.037737+00:00",
     "gec": {
       "total": 46,
       "velocity": {
         "score": 8,
         "max": 30,
-        "velocity_ratio": 0.88
+        "velocity_ratio": 0.86
       },
       "momentum": {
         "score": 25,
         "max": 25,
-        "pct_change": 45.4,
+        "pct_change": 43.2,
         "direction": "up"
       },
       "appreciation": {
@@ -920,7 +920,7 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.56
+        "entry_ratio": 0.55
       }
     },
     "score": 46,
@@ -932,16 +932,16 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 11.4,
     "trend_direction": "up",
-    "tx_count_12m": 900,
+    "tx_count_12m": 899,
     "median_psf_12m": 1258,
-    "offplan_pct": 70.8,
-    "computed_at": "2026-12-06T09:34:16.311665+00:00",
+    "offplan_pct": 70.9,
+    "computed_at": "2026-12-07T10:38:16.069326+00:00",
     "gec": {
       "total": 46,
       "velocity": {
         "score": 9,
         "max": 30,
-        "velocity_ratio": 0.95
+        "velocity_ratio": 0.94
       },
       "momentum": {
         "score": 14,
@@ -962,10 +962,52 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.31
+        "entry_ratio": 0.3
       }
     },
     "score": 46,
+    "color": "red"
+  },
+  "Al Bateen": {
+    "slug": "al-bateen",
+    "district_name": "Al Bateen",
+    "score_type": "yield_stability",
+    "ready_pct_alltime": 95.0,
+    "trend_direction": "up",
+    "tx_count_12m": 11,
+    "median_psf_12m": 744,
+    "offplan_pct": 0.0,
+    "computed_at": "2026-12-07T10:38:15.813190+00:00",
+    "ys": {
+      "total": 45,
+      "momentum": {
+        "score": 16,
+        "max": 30,
+        "pct_change": 2.9,
+        "direction": "up"
+      },
+      "yield": {
+        "score": 12,
+        "max": 25,
+        "gross_yield_pct": null
+      },
+      "liquidity": {
+        "score": 10,
+        "max": 20,
+        "recency_ratio": 1.12
+      },
+      "stability": {
+        "score": 2,
+        "max": 15,
+        "cov": 0.512
+      },
+      "appreciation": {
+        "score": 5,
+        "max": 10,
+        "ratio": null
+      }
+    },
+    "score": 45,
     "color": "red"
   },
   "Central District": {
@@ -977,7 +1019,7 @@
     "tx_count_12m": 12,
     "median_psf_12m": 316,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.385468+00:00",
+    "computed_at": "2026-12-07T10:38:16.105823+00:00",
     "ys": {
       "total": 44,
       "momentum": {
@@ -1019,7 +1061,7 @@
     "tx_count_12m": 250,
     "median_psf_12m": 2238,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-06T09:34:16.455242+00:00",
+    "computed_at": "2026-12-07T10:38:16.138691+00:00",
     "gec": {
       "total": 44,
       "velocity": {
@@ -1061,7 +1103,7 @@
     "tx_count_12m": 158,
     "median_psf_12m": 1137,
     "offplan_pct": 73.4,
-    "computed_at": "2026-12-06T09:34:16.366435+00:00",
+    "computed_at": "2026-12-07T10:38:16.096235+00:00",
     "ys": {
       "total": 43,
       "momentum": {
@@ -1094,48 +1136,6 @@
     "score": 43,
     "color": "red"
   },
-  "Al Bateen": {
-    "slug": "al-bateen",
-    "district_name": "Al Bateen",
-    "score_type": "yield_stability",
-    "ready_pct_alltime": 95.0,
-    "trend_direction": "down",
-    "tx_count_12m": 11,
-    "median_psf_12m": 744,
-    "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:15.790173+00:00",
-    "ys": {
-      "total": 42,
-      "momentum": {
-        "score": 13,
-        "max": 30,
-        "pct_change": -4.8,
-        "direction": "down"
-      },
-      "yield": {
-        "score": 12,
-        "max": 25,
-        "gross_yield_pct": null
-      },
-      "liquidity": {
-        "score": 10,
-        "max": 20,
-        "recency_ratio": 1.12
-      },
-      "stability": {
-        "score": 2,
-        "max": 15,
-        "cov": 0.524
-      },
-      "appreciation": {
-        "score": 5,
-        "max": 10,
-        "ratio": null
-      }
-    },
-    "score": 42,
-    "color": "red"
-  },
   "Zakhir": {
     "slug": "zakhir",
     "district_name": "Zakhir",
@@ -1145,7 +1145,7 @@
     "tx_count_12m": 15,
     "median_psf_12m": 615,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.709267+00:00",
+    "computed_at": "2026-12-07T10:38:16.263217+00:00",
     "ys": {
       "total": 42,
       "momentum": {
@@ -1184,10 +1184,10 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 35.8,
     "trend_direction": "up",
-    "tx_count_12m": 106,
+    "tx_count_12m": 105,
     "median_psf_12m": 1361,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.282817+00:00",
+    "computed_at": "2026-12-07T10:38:16.055141+00:00",
     "gec": {
       "total": 37,
       "velocity": {
@@ -1229,13 +1229,13 @@
     "tx_count_12m": 551,
     "median_psf_12m": 3729,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-06T09:34:16.413885+00:00",
+    "computed_at": "2026-12-07T10:38:16.119429+00:00",
     "gec": {
       "total": 35,
       "velocity": {
         "score": 0,
         "max": 30,
-        "velocity_ratio": 0.08
+        "velocity_ratio": 0.07
       },
       "momentum": {
         "score": 12,
@@ -1271,7 +1271,7 @@
     "tx_count_12m": 19,
     "median_psf_12m": 386,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.557935+00:00",
+    "computed_at": "2026-12-07T10:38:16.187442+00:00",
     "ys": {
       "total": 35,
       "momentum": {
@@ -1310,10 +1310,10 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 2.6,
     "trend_direction": "up",
-    "tx_count_12m": 975,
+    "tx_count_12m": 974,
     "median_psf_12m": 1516,
-    "offplan_pct": 93.2,
-    "computed_at": "2026-12-06T09:34:16.729477+00:00",
+    "offplan_pct": 93.3,
+    "computed_at": "2026-12-07T10:38:16.273821+00:00",
     "gec": {
       "total": 35,
       "velocity": {
@@ -1355,13 +1355,13 @@
     "tx_count_12m": 23,
     "median_psf_12m": 698,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:16.515053+00:00",
+    "computed_at": "2026-12-07T10:38:16.166676+00:00",
     "ys": {
-      "total": 26,
+      "total": 29,
       "momentum": {
-        "score": 4,
+        "score": 7,
         "max": 30,
-        "pct_change": -27.7,
+        "pct_change": -18.7,
         "direction": "down"
       },
       "yield": {
@@ -1377,7 +1377,7 @@
       "stability": {
         "score": 2,
         "max": 15,
-        "cov": 0.362
+        "cov": 0.363
       },
       "appreciation": {
         "score": 5,
@@ -1385,7 +1385,7 @@
         "ratio": null
       }
     },
-    "score": 26,
+    "score": 29,
     "color": "red"
   },
   "Al Khibeesi": {
@@ -1394,16 +1394,16 @@
     "score_type": "yield_stability",
     "ready_pct_alltime": 100.0,
     "trend_direction": "down",
-    "tx_count_12m": 43,
-    "median_psf_12m": 389,
+    "tx_count_12m": 42,
+    "median_psf_12m": 369,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-06T09:34:15.954159+00:00",
+    "computed_at": "2026-12-07T10:38:15.891339+00:00",
     "ys": {
       "total": 24,
       "momentum": {
         "score": 0,
         "max": 30,
-        "pct_change": -75.5,
+        "pct_change": -78.2,
         "direction": "down"
       },
       "yield": {
@@ -1414,7 +1414,7 @@
       "liquidity": {
         "score": 5,
         "max": 20,
-        "recency_ratio": 0.49
+        "recency_ratio": 0.5
       },
       "stability": {
         "score": 2,

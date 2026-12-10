@@ -41,8 +41,8 @@
   "Al Bahyah": {
     "slug": "al-bahyah",
     "tx_count_all": 2320,
-    "tx_count_12m": 752,
-    "median_psf": 1193,
+    "tx_count_12m": 746,
+    "median_psf": 1194,
     "p10_psf": 456,
     "p90_psf": 2400,
     "median_price": 2610500,
@@ -205,19 +205,19 @@
   },
   "Al Jubail Island": {
     "slug": "al-jubail-island",
-    "tx_count_all": 1622,
-    "tx_count_12m": 275,
-    "median_psf": 1904,
+    "tx_count_all": 1623,
+    "tx_count_12m": 276,
+    "median_psf": 1909,
     "p10_psf": 1503,
     "p90_psf": 2517,
-    "median_price": 6700000,
+    "median_price": 6750000,
     "top_layouts": [
       "4 beds",
       "3 beds",
       "5 beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Al Kasir": {
     "slug": "al-kasir",
@@ -294,19 +294,19 @@
   },
   "Al Layyan": {
     "slug": "al-layyan",
-    "tx_count_all": 2788,
-    "tx_count_12m": 921,
+    "tx_count_all": 2789,
+    "tx_count_12m": 922,
     "median_psf": 1444,
     "p10_psf": 971,
     "p90_psf": 1591,
-    "median_price": 2244773,
+    "median_price": 2244776,
     "top_layouts": [
       "2 beds",
       "3 beds",
       "4 beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Al Manhal": {
     "slug": "al-manhal",
@@ -539,19 +539,19 @@
   },
   "Al Rahah": {
     "slug": "al-rahah",
-    "tx_count_all": 3895,
-    "tx_count_12m": 1238,
-    "median_psf": 2004,
-    "p10_psf": 1433,
+    "tx_count_all": 3920,
+    "tx_count_12m": 1259,
+    "median_psf": 2008,
+    "p10_psf": 1440,
     "p90_psf": 2900,
-    "median_price": 3430930,
+    "median_price": 3521520,
     "top_layouts": [
-      "2 beds",
       "1 bed",
+      "2 beds",
       "3 beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Al Rahbah": {
     "slug": "al-rahbah",
@@ -600,11 +600,11 @@
   },
   "Al Reef": {
     "slug": "al-reef",
-    "tx_count_all": 6551,
-    "tx_count_12m": 330,
+    "tx_count_all": 6552,
+    "tx_count_12m": 328,
     "median_psf": 1030,
     "p10_psf": 852,
-    "p90_psf": 1321,
+    "p90_psf": 1323,
     "median_price": 1500000,
     "top_layouts": [
       "2 beds",
@@ -612,23 +612,23 @@
       "3 beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-07"
+    "last_sale": "2026-12-09"
   },
   "Al Reem Island": {
     "slug": "al-reem-island",
-    "tx_count_all": 27967,
-    "tx_count_12m": 7332,
-    "median_psf": 1716,
-    "p10_psf": 1121,
-    "p90_psf": 2185,
-    "median_price": 1774426,
+    "tx_count_all": 27979,
+    "tx_count_12m": 7300,
+    "median_psf": 1714,
+    "p10_psf": 1120,
+    "p90_psf": 2181,
+    "median_price": 1770905,
     "top_layouts": [
       "1 bed",
       "2 beds",
       "studio"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Al Sa`Adah": {
     "slug": "al-sa-adah",
@@ -648,19 +648,19 @@
   },
   "Al Saadiyat Island": {
     "slug": "al-saadiyat-island",
-    "tx_count_all": 10870,
-    "tx_count_12m": 2366,
-    "median_psf": 3284,
-    "p10_psf": 1604,
-    "p90_psf": 4563,
-    "median_price": 4329300,
+    "tx_count_all": 10878,
+    "tx_count_12m": 2357,
+    "median_psf": 3290,
+    "p10_psf": 1603,
+    "p90_psf": 4570,
+    "median_price": 4368354,
     "top_layouts": [
       "2 beds",
       "1 bed",
       "3 beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Al Sader": {
     "slug": "al-sader",
@@ -734,10 +734,10 @@
   },
   "Al Shamkhah": {
     "slug": "al-shamkhah",
-    "tx_count_all": 3510,
-    "tx_count_12m": 906,
+    "tx_count_all": 3514,
+    "tx_count_12m": 905,
     "median_psf": 1258,
-    "p10_psf": 907,
+    "p10_psf": 900,
     "p90_psf": 1605,
     "median_price": 1016192,
     "top_layouts": [
@@ -746,7 +746,7 @@
       "1 bed"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Al Shawamekh": {
     "slug": "al-shawamekh",
@@ -822,10 +822,10 @@
   },
   "Bani Yas": {
     "slug": "bani-yas",
-    "tx_count_all": 599,
-    "tx_count_12m": 158,
+    "tx_count_all": 600,
+    "tx_count_12m": 159,
     "median_psf": 1137,
-    "p10_psf": 754,
+    "p10_psf": 729,
     "p90_psf": 1255,
     "median_price": 2500000,
     "top_layouts": [
@@ -834,7 +834,7 @@
       "6+ beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-11-27"
+    "last_sale": "2026-12-09"
   },
   "Central District": {
     "slug": "central-district",
@@ -876,19 +876,19 @@
   },
   "Fahid Island": {
     "slug": "fahid-island",
-    "tx_count_all": 1613,
-    "tx_count_12m": 558,
+    "tx_count_all": 1614,
+    "tx_count_12m": 559,
     "median_psf": 3731,
-    "p10_psf": 3126,
-    "p90_psf": 4279,
-    "median_price": 4971102,
+    "p10_psf": 3127,
+    "p90_psf": 4278,
+    "median_price": 4970903,
     "top_layouts": [
       "2 beds",
       "1 bed",
       "3 beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Falaj Hazza'": {
     "slug": "falaj-hazza",
@@ -904,19 +904,19 @@
   },
   "Ghadeer Al Tayr": {
     "slug": "ghadeer-al-tayr",
-    "tx_count_all": 883,
-    "tx_count_12m": 348,
+    "tx_count_all": 884,
+    "tx_count_12m": 349,
     "median_psf": 1778,
     "p10_psf": 1423,
-    "p90_psf": 3706,
-    "median_price": 4484888,
+    "p90_psf": 3700,
+    "median_price": 4490000,
     "top_layouts": [
       "1 bed",
       "4 beds",
       "2 beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-11-28"
+    "last_sale": "2026-12-09"
   },
   "Ghantout": {
     "slug": "ghantout",
@@ -989,19 +989,19 @@
   },
   "Khalifa City": {
     "slug": "khalifa-city",
-    "tx_count_all": 4449,
-    "tx_count_12m": 1075,
-    "median_psf": 1256,
-    "p10_psf": 812,
-    "p90_psf": 1703,
-    "median_price": 1305000,
+    "tx_count_all": 4454,
+    "tx_count_12m": 1039,
+    "median_psf": 1293,
+    "p10_psf": 810,
+    "p90_psf": 1707,
+    "median_price": 1368000,
     "top_layouts": [
       "studio",
       "2 beds",
       "4 beds"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Madinat Al Riyad": {
     "slug": "madinat-al-riyad",
@@ -1130,10 +1130,10 @@
   "Rabdan": {
     "slug": "rabdan",
     "tx_count_all": 409,
-    "tx_count_12m": 64,
+    "tx_count_12m": 63,
     "median_psf": 1092,
-    "p10_psf": 802,
-    "p90_psf": 1395,
+    "p10_psf": 801,
+    "p90_psf": 1400,
     "median_price": 4900000,
     "top_layouts": [
       "5 beds",
@@ -1219,19 +1219,19 @@
   },
   "Yas Island": {
     "slug": "yas-island",
-    "tx_count_all": 22003,
-    "tx_count_12m": 4608,
-    "median_psf": 2266,
+    "tx_count_all": 22012,
+    "tx_count_12m": 4602,
+    "median_psf": 2267,
     "p10_psf": 1481,
-    "p90_psf": 2927,
-    "median_price": 2046500,
+    "p90_psf": 2926,
+    "median_price": 2047920,
     "top_layouts": [
       "1 bed",
       "2 beds",
       "studio"
     ],
     "is_12m": true,
-    "last_sale": "2026-12-08"
+    "last_sale": "2026-12-09"
   },
   "Zakhir": {
     "slug": "zakhir",

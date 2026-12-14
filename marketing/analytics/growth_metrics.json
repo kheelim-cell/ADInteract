@@ -1,158 +1,158 @@
 {
-  "generated_at": "2026-12-07T12:56:00.995430+00:00",
+  "generated_at": "2026-12-14T18:50:23.499595+00:00",
   "ga4": {
     "period_7d": {
-      "sessions": 957,
-      "total_users": 629,
-      "new_users": 482,
-      "returning_users_pct": 23.4,
-      "share_events": 0,
+      "sessions": 1734,
+      "total_users": 1286,
+      "new_users": 1100,
+      "returning_users_pct": 14.5,
+      "share_events": 2,
       "top_sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 615
+          "sessions": 1252
         },
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 308
-        },
-        {
-          "source": "(not set)",
-          "medium": "(not set)",
-          "sessions": 15
+          "sessions": 422
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 15
+          "sessions": 33
         },
         {
-          "source": "chatgpt.com",
-          "medium": "ai-assistant",
-          "sessions": 6
+          "source": "(not set)",
+          "medium": "(not set)",
+          "sessions": 28
         },
         {
           "source": "yandex.kz",
           "medium": "referral",
-          "sessions": 5
+          "sessions": 12
+        },
+        {
+          "source": "chatgpt.com",
+          "medium": "ai-assistant",
+          "sessions": 7
+        },
+        {
+          "source": "facebook.com",
+          "medium": "referral",
+          "sessions": 2
         },
         {
           "source": "l.instagram.com",
           "medium": "referral",
-          "sessions": 3
+          "sessions": 2
+        },
+        {
+          "source": "m.facebook.com",
+          "medium": "referral",
+          "sessions": 2
         },
         {
           "source": "ntp.msn.com",
           "medium": "referral",
           "sessions": 2
-        },
-        {
-          "source": "ig",
-          "medium": "paid",
-          "sessions": 1
-        },
-        {
-          "source": "whatsapp",
-          "medium": "share",
-          "sessions": 1
         }
       ],
       "top_landing_pages": [
         {
           "page": "/",
-          "sessions": 281
+          "sessions": 348
         },
         {
           "page": "(not set)",
-          "sessions": 57
+          "sessions": 70
         },
         {
           "page": "/?range=1m",
-          "sessions": 15
+          "sessions": 19
+        },
+        {
+          "page": "",
+          "sessions": 13
+        },
+        {
+          "page": "/project/Sea La Vie?project=Sea+La+Vie&layout=2+beds",
+          "sessions": 12
         },
         {
           "page": "/ar",
           "sessions": 11
         },
         {
-          "page": "/?project=Sunstone&propType=apartment&layout=1+bed",
-          "sessions": 10
-        },
-        {
-          "page": "/area/al-maryah-island",
-          "sessions": 9
-        },
-        {
-          "page": "/?type=off-plan&propType=villa&layout=5+beds&sort=layout&dir=asc",
-          "sessions": 7
-        },
-        {
-          "page": "/rental?rsort=median_rent&rdir=desc",
-          "sessions": 7
-        },
-        {
-          "page": "",
-          "sessions": 6
-        },
-        {
-          "page": "/?district=Al+Reem+Island",
-          "sessions": 6
-        },
-        {
-          "page": "/?layout=3+beds",
-          "sessions": 6
-        },
-        {
-          "page": "/?project=Manarat+Living+Ii&layout=2+beds",
-          "sessions": 6
+          "page": "/?district=Ghadeer+Al+Tayr",
+          "sessions": 8
         },
         {
           "page": "/?project=Noya+-+Phase+3+-+Luma",
-          "sessions": 6
+          "sessions": 8
+        },
+        {
+          "page": "/?project=Saadiyat+Grove+-+The+Source+Terraces",
+          "sessions": 8
+        },
+        {
+          "page": "/investors/calculator",
+          "sessions": 8
         },
         {
           "page": "/investors/pipeline",
-          "sessions": 6
+          "sessions": 8
         },
         {
-          "page": "/project/Al Zeina?project=Al+Zeina&range=3y&layout=3+beds%2C4+beds",
-          "sessions": 6
+          "page": "/rental?rsort=median_rent&rdir=desc&ry=2025&rl=2+beds",
+          "sessions": 8
+        },
+        {
+          "page": "/?project=Al+Maryah+Vista&layout=1+bed",
+          "sessions": 7
+        },
+        {
+          "page": "/?project=Al+Maryah+Vista&range=3m&layout=1+bed",
+          "sessions": 7
+        },
+        {
+          "page": "/?project=Al+Maryah+Vista+I&range=3m&layout=studio",
+          "sessions": 7
         }
       ]
     },
     "period_30d": {
-      "sessions": 4905,
-      "total_users": 2833,
-      "new_users": 2559,
-      "returning_users_pct": 9.7,
-      "share_events": 11,
+      "sessions": 5407,
+      "total_users": 3199,
+      "new_users": 2913,
+      "returning_users_pct": 8.9,
+      "share_events": 9,
       "top_sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 3195
+          "sessions": 3602
         },
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1507
+          "sessions": 1516
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 86
+          "sessions": 99
         },
         {
           "source": "yandex.kz",
           "medium": "referral",
-          "sessions": 42
+          "sessions": 40
         },
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 27
+          "sessions": 39
         },
         {
           "source": "chatgpt.com",
@@ -165,53 +165,57 @@
           "sessions": 8
         },
         {
-          "source": "yahoo",
-          "medium": "organic",
-          "sessions": 8
-        },
-        {
           "source": "facebook.com",
           "medium": "referral",
-          "sessions": 6
+          "sessions": 5
+        },
+        {
+          "source": "ntp.msn.com",
+          "medium": "referral",
+          "sessions": 5
         },
         {
           "source": "m.facebook.com",
           "medium": "referral",
-          "sessions": 5
+          "sessions": 4
         }
       ],
       "top_landing_pages": [
         {
           "page": "/",
-          "sessions": 1370
+          "sessions": 1371
         },
         {
           "page": "(not set)",
-          "sessions": 301
-        },
-        {
-          "page": "/ar",
-          "sessions": 58
-        },
-        {
-          "page": "/investors/calculator",
-          "sessions": 51
+          "sessions": 288
         },
         {
           "page": "/?range=1m",
-          "sessions": 46
+          "sessions": 60
+        },
+        {
+          "page": "/ar",
+          "sessions": 49
+        },
+        {
+          "page": "/investors/calculator",
+          "sessions": 49
         },
         {
           "page": "/project/Sea La Vie?project=Sea+La+Vie&layout=2+beds",
-          "sessions": 42
+          "sessions": 40
         },
         {
           "page": "/?project=Noya+-+Phase+3+-+Luma",
-          "sessions": 30
+          "sessions": 27
         },
         {
           "page": "/project/Rixos Residences Al Reem Island?project=Rixos+Residences+Al+Reem+Island&range=1m",
           "sessions": 25
+        },
+        {
+          "page": "/?district=Al+Reem+Island",
+          "sessions": 24
         },
         {
           "page": "/?project=Manarat+Living+Ii&layout=2+beds",
@@ -219,10 +223,6 @@
         },
         {
           "page": "/rental?rsort=median_rent&rdir=desc",
-          "sessions": 24
-        },
-        {
-          "page": "/?district=Al+Reem+Island",
           "sessions": 22
         },
         {
@@ -238,7 +238,7 @@
           "sessions": 20
         },
         {
-          "page": "/?project=Manarat+Living+Ii&range=3m&layout=2+beds",
+          "page": "/?project=Manarat+Living+I&layout=2+beds",
           "sessions": 20
         }
       ]

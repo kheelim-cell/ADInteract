@@ -3,18 +3,18 @@
     "slug": "al-rahah",
     "district_name": "Al Rahah",
     "score_type": "both",
-    "ready_pct_alltime": 58.6,
+    "ready_pct_alltime": 57.0,
     "trend_direction": "up",
-    "tx_count_12m": 1362,
-    "median_psf_12m": 2045,
-    "offplan_pct": 77.2,
-    "computed_at": "2026-12-15T20:57:10.171847+00:00",
+    "tx_count_12m": 1485,
+    "median_psf_12m": 2149,
+    "offplan_pct": 79.0,
+    "computed_at": "2026-12-16T12:56:49.706289+00:00",
     "ys": {
-      "total": 55,
+      "total": 57,
       "momentum": {
         "score": 24,
         "max": 30,
-        "pct_change": 25.0,
+        "pct_change": 25.1,
         "direction": "up"
       },
       "yield": {
@@ -23,38 +23,38 @@
         "gross_yield_pct": 3.6
       },
       "liquidity": {
-        "score": 17,
+        "score": 19,
         "max": 20,
-        "recency_ratio": 2.46
+        "recency_ratio": 2.95
       },
       "stability": {
         "score": 5,
         "max": 15,
-        "cov": 0.248
+        "cov": 0.252
       },
       "appreciation": {
         "score": 1,
         "max": 10,
-        "ratio": 0.69
+        "ratio": 0.68
       }
     },
     "gec": {
-      "total": 81,
+      "total": 82,
       "velocity": {
         "score": 30,
         "max": 30,
-        "velocity_ratio": 3.03
+        "velocity_ratio": 3.58
       },
       "momentum": {
-        "score": 23,
+        "score": 24,
         "max": 25,
-        "pct_change": 36.4,
+        "pct_change": 37.7,
         "direction": "up"
       },
       "appreciation": {
         "score": 3,
         "max": 20,
-        "ratio": 0.69
+        "ratio": 0.68
       },
       "developer": {
         "score": 15,
@@ -64,10 +64,10 @@
       "entry": {
         "score": 10,
         "max": 10,
-        "entry_ratio": 3.19
+        "entry_ratio": 3.9
       }
     },
-    "score": 81,
+    "score": 82,
     "color": "green"
   },
   "Ramhan Island": {
@@ -79,7 +79,7 @@
     "tx_count_12m": 453,
     "median_psf_12m": 4008,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-15T20:57:10.563152+00:00",
+    "computed_at": "2026-12-16T12:56:49.960823+00:00",
     "gec": {
       "total": 81,
       "velocity": {
@@ -121,7 +121,7 @@
     "tx_count_12m": 3800,
     "median_psf_12m": 1924,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-15T20:57:09.965761+00:00",
+    "computed_at": "2026-12-16T12:56:49.571717+00:00",
     "gec": {
       "total": 77,
       "velocity": {
@@ -163,7 +163,7 @@
     "tx_count_12m": 30,
     "median_psf_12m": 2372,
     "offplan_pct": 3.3,
-    "computed_at": "2026-12-15T20:57:10.018880+00:00",
+    "computed_at": "2026-12-16T12:56:49.605520+00:00",
     "ys": {
       "total": 65,
       "momentum": {
@@ -202,16 +202,16 @@
     "score_type": "both",
     "ready_pct_alltime": 44.9,
     "trend_direction": "up",
-    "tx_count_12m": 460,
-    "median_psf_12m": 2507,
-    "offplan_pct": 68.7,
-    "computed_at": "2026-12-15T20:57:10.093351+00:00",
+    "tx_count_12m": 461,
+    "median_psf_12m": 2501,
+    "offplan_pct": 68.5,
+    "computed_at": "2026-12-16T12:56:49.655111+00:00",
     "ys": {
       "total": 62,
       "momentum": {
         "score": 30,
         "max": 30,
-        "pct_change": 45.8,
+        "pct_change": 45.4,
         "direction": "up"
       },
       "yield": {
@@ -222,7 +222,7 @@
       "liquidity": {
         "score": 7,
         "max": 20,
-        "recency_ratio": 0.63
+        "recency_ratio": 0.64
       },
       "stability": {
         "score": 2,
@@ -276,7 +276,7 @@
     "tx_count_12m": 12,
     "median_psf_12m": 943,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.580018+00:00",
+    "computed_at": "2026-12-16T12:56:49.971423+00:00",
     "ys": {
       "total": 61,
       "momentum": {
@@ -318,7 +318,7 @@
     "tx_count_12m": 324,
     "median_psf_12m": 1030,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.204066+00:00",
+    "computed_at": "2026-12-16T12:56:49.729192+00:00",
     "ys": {
       "total": 60,
       "momentum": {
@@ -360,7 +360,7 @@
     "tx_count_12m": 13,
     "median_psf_12m": 290,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.499326+00:00",
+    "computed_at": "2026-12-16T12:56:49.916105+00:00",
     "ys": {
       "total": 59,
       "momentum": {
@@ -402,7 +402,7 @@
     "tx_count_12m": 922,
     "median_psf_12m": 1444,
     "offplan_pct": 78.7,
-    "computed_at": "2026-12-15T20:57:10.058797+00:00",
+    "computed_at": "2026-12-16T12:56:49.632154+00:00",
     "ys": {
       "total": 54,
       "momentum": {
@@ -473,7 +473,7 @@
     "tx_count_12m": 28,
     "median_psf_12m": 886,
     "offplan_pct": 3.6,
-    "computed_at": "2026-12-15T20:57:10.254865+00:00",
+    "computed_at": "2026-12-16T12:56:49.764985+00:00",
     "ys": {
       "total": 55,
       "momentum": {
@@ -512,10 +512,10 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 1.1,
     "trend_direction": "up",
-    "tx_count_12m": 719,
+    "tx_count_12m": 720,
     "median_psf_12m": 1257,
     "offplan_pct": 98.9,
-    "computed_at": "2026-12-15T20:57:09.905971+00:00",
+    "computed_at": "2026-12-16T12:56:49.534382+00:00",
     "gec": {
       "total": 54,
       "velocity": {
@@ -542,7 +542,7 @@
       "entry": {
         "score": 10,
         "max": 10,
-        "entry_ratio": 2.2
+        "entry_ratio": 2.21
       }
     },
     "score": 54,
@@ -557,7 +557,7 @@
     "tx_count_12m": 273,
     "median_psf_12m": 1909,
     "offplan_pct": 61.9,
-    "computed_at": "2026-12-15T20:57:10.006111+00:00",
+    "computed_at": "2026-12-16T12:56:49.597339+00:00",
     "gec": {
       "total": 54,
       "velocity": {
@@ -599,7 +599,7 @@
     "tx_count_12m": 61,
     "median_psf_12m": 1092,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.549702+00:00",
+    "computed_at": "2026-12-16T12:56:49.948089+00:00",
     "ys": {
       "total": 54,
       "momentum": {
@@ -641,7 +641,7 @@
     "tx_count_12m": 15,
     "median_psf_12m": 352,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:09.992357+00:00",
+    "computed_at": "2026-12-16T12:56:49.588147+00:00",
     "ys": {
       "total": 52,
       "momentum": {
@@ -683,7 +683,7 @@
     "tx_count_12m": 10,
     "median_psf_12m": 349,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.381096+00:00",
+    "computed_at": "2026-12-16T12:56:49.846003+00:00",
     "ys": {
       "total": 51,
       "momentum": {
@@ -722,27 +722,27 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 2.7,
     "trend_direction": "down",
-    "tx_count_12m": 347,
+    "tx_count_12m": 349,
     "median_psf_12m": 1778,
     "offplan_pct": 97.7,
-    "computed_at": "2026-12-15T20:57:10.419898+00:00",
+    "computed_at": "2026-12-16T12:56:49.870464+00:00",
     "gec": {
       "total": 51,
       "velocity": {
         "score": 30,
         "max": 30,
-        "velocity_ratio": 5.67
+        "velocity_ratio": 5.71
       },
       "momentum": {
         "score": 4,
         "max": 25,
-        "pct_change": -25.7,
+        "pct_change": -25.4,
         "direction": "down"
       },
       "appreciation": {
         "score": 4,
         "max": 20,
-        "ratio": 0.75
+        "ratio": 0.74
       },
       "developer": {
         "score": 11,
@@ -752,7 +752,7 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.37
+        "entry_ratio": 0.39
       }
     },
     "score": 51,
@@ -767,7 +767,7 @@
     "tx_count_12m": 17,
     "median_psf_12m": 1163,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.118554+00:00",
+    "computed_at": "2026-12-16T12:56:49.672036+00:00",
     "ys": {
       "total": 50,
       "momentum": {
@@ -800,16 +800,58 @@
     "score": 50,
     "color": "amber"
   },
+  "Khalifa City": {
+    "slug": "khalifa-city",
+    "district_name": "Khalifa City",
+    "score_type": "growth_early_cycle",
+    "ready_pct_alltime": 31.2,
+    "trend_direction": "up",
+    "tx_count_12m": 1065,
+    "median_psf_12m": 1302,
+    "offplan_pct": 80.7,
+    "computed_at": "2026-12-16T12:56:49.899114+00:00",
+    "gec": {
+      "total": 50,
+      "velocity": {
+        "score": 8,
+        "max": 30,
+        "velocity_ratio": 0.81
+      },
+      "momentum": {
+        "score": 15,
+        "max": 25,
+        "pct_change": 9.6,
+        "direction": "up"
+      },
+      "appreciation": {
+        "score": 9,
+        "max": 20,
+        "ratio": 1.0
+      },
+      "developer": {
+        "score": 11,
+        "max": 15,
+        "project_growth_ratio": 1.17
+      },
+      "entry": {
+        "score": 7,
+        "max": 10,
+        "entry_ratio": 1.0
+      }
+    },
+    "score": 50,
+    "color": "amber"
+  },
   "Al Reem Island": {
     "slug": "al-reem-island",
     "district_name": "Al Reem Island",
     "score_type": "both",
     "ready_pct_alltime": 50.9,
     "trend_direction": "up",
-    "tx_count_12m": 7255,
+    "tx_count_12m": 7275,
     "median_psf_12m": 1717,
     "offplan_pct": 73.3,
-    "computed_at": "2026-12-15T20:57:10.228786+00:00",
+    "computed_at": "2026-12-16T12:56:49.746542+00:00",
     "ys": {
       "total": 49,
       "momentum": {
@@ -831,7 +873,7 @@
       "stability": {
         "score": 5,
         "max": 15,
-        "cov": 0.235
+        "cov": 0.236
       },
       "appreciation": {
         "score": 2,
@@ -840,11 +882,11 @@
       }
     },
     "gec": {
-      "total": 43,
+      "total": 47,
       "velocity": {
         "score": 8,
         "max": 30,
-        "velocity_ratio": 0.85
+        "velocity_ratio": 0.86
       },
       "momentum": {
         "score": 18,
@@ -858,14 +900,14 @@
         "ratio": 0.74
       },
       "developer": {
-        "score": 11,
+        "score": 15,
         "max": 15,
-        "project_growth_ratio": 1.47
+        "project_growth_ratio": 1.5
       },
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.69
+        "entry_ratio": 0.7
       }
     },
     "score": 49,
@@ -880,7 +922,7 @@
     "tx_count_12m": 163,
     "median_psf_12m": 1137,
     "offplan_pct": 73.0,
-    "computed_at": "2026-12-15T20:57:10.367303+00:00",
+    "computed_at": "2026-12-16T12:56:49.836772+00:00",
     "ys": {
       "total": 47,
       "momentum": {
@@ -913,58 +955,16 @@
     "score": 47,
     "color": "red"
   },
-  "Khalifa City": {
-    "slug": "khalifa-city",
-    "district_name": "Khalifa City",
-    "score_type": "growth_early_cycle",
-    "ready_pct_alltime": 31.3,
-    "trend_direction": "up",
-    "tx_count_12m": 1061,
-    "median_psf_12m": 1302,
-    "offplan_pct": 80.6,
-    "computed_at": "2026-12-15T20:57:10.473135+00:00",
-    "gec": {
-      "total": 47,
-      "velocity": {
-        "score": 8,
-        "max": 30,
-        "velocity_ratio": 0.8
-      },
-      "momentum": {
-        "score": 15,
-        "max": 25,
-        "pct_change": 9.6,
-        "direction": "up"
-      },
-      "appreciation": {
-        "score": 9,
-        "max": 20,
-        "ratio": 1.0
-      },
-      "developer": {
-        "score": 11,
-        "max": 15,
-        "project_growth_ratio": 1.17
-      },
-      "entry": {
-        "score": 4,
-        "max": 10,
-        "entry_ratio": 0.98
-      }
-    },
-    "score": 47,
-    "color": "red"
-  },
   "Al Saadiyat Island": {
     "slug": "al-saadiyat-island",
     "district_name": "Al Saadiyat Island",
     "score_type": "growth_early_cycle",
-    "ready_pct_alltime": 18.2,
+    "ready_pct_alltime": 18.3,
     "trend_direction": "up",
-    "tx_count_12m": 2345,
+    "tx_count_12m": 2350,
     "median_psf_12m": 3290,
-    "offplan_pct": 84.6,
-    "computed_at": "2026-12-15T20:57:10.273025+00:00",
+    "offplan_pct": 84.4,
+    "computed_at": "2026-12-16T12:56:49.777494+00:00",
     "gec": {
       "total": 46,
       "velocity": {
@@ -975,7 +975,7 @@
       "momentum": {
         "score": 25,
         "max": 25,
-        "pct_change": 42.0,
+        "pct_change": 42.6,
         "direction": "up"
       },
       "appreciation": {
@@ -1003,10 +1003,10 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 11.5,
     "trend_direction": "up",
-    "tx_count_12m": 903,
+    "tx_count_12m": 905,
     "median_psf_12m": 1259,
-    "offplan_pct": 70.5,
-    "computed_at": "2026-12-15T20:57:10.324416+00:00",
+    "offplan_pct": 70.4,
+    "computed_at": "2026-12-16T12:56:49.809665+00:00",
     "gec": {
       "total": 46,
       "velocity": {
@@ -1045,16 +1045,16 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 15.1,
     "trend_direction": "up",
-    "tx_count_12m": 4500,
-    "median_psf_12m": 2271,
+    "tx_count_12m": 4532,
+    "median_psf_12m": 2268,
     "offplan_pct": 88.7,
-    "computed_at": "2026-12-15T20:57:10.621127+00:00",
+    "computed_at": "2026-12-16T12:56:50.004666+00:00",
     "gec": {
       "total": 46,
       "velocity": {
         "score": 6,
         "max": 30,
-        "velocity_ratio": 0.67
+        "velocity_ratio": 0.68
       },
       "momentum": {
         "score": 22,
@@ -1075,7 +1075,7 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.43
+        "entry_ratio": 0.46
       }
     },
     "score": 46,
@@ -1087,21 +1087,21 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 0.0,
     "trend_direction": "up",
-    "tx_count_12m": 249,
-    "median_psf_12m": 2240,
+    "tx_count_12m": 254,
+    "median_psf_12m": 2252,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-15T20:57:10.432840+00:00",
+    "computed_at": "2026-12-16T12:56:49.879023+00:00",
     "gec": {
-      "total": 44,
+      "total": 45,
       "velocity": {
         "score": 1,
         "max": 30,
-        "velocity_ratio": 0.15
+        "velocity_ratio": 0.16
       },
       "momentum": {
-        "score": 16,
+        "score": 17,
         "max": 25,
-        "pct_change": 14.3,
+        "pct_change": 15.0,
         "direction": "up"
       },
       "appreciation": {
@@ -1117,10 +1117,10 @@
       "entry": {
         "score": 2,
         "max": 10,
-        "entry_ratio": 0.47
+        "entry_ratio": 0.54
       }
     },
-    "score": 44,
+    "score": 45,
     "color": "red"
   },
   "Zakhir": {
@@ -1132,7 +1132,7 @@
     "tx_count_12m": 15,
     "median_psf_12m": 615,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.637020+00:00",
+    "computed_at": "2026-12-16T12:56:50.015468+00:00",
     "ys": {
       "total": 42,
       "momentum": {
@@ -1174,7 +1174,7 @@
     "tx_count_12m": 10,
     "median_psf_12m": 613,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:09.919210+00:00",
+    "computed_at": "2026-12-16T12:56:49.543207+00:00",
     "ys": {
       "total": 39,
       "momentum": {
@@ -1216,7 +1216,7 @@
     "tx_count_12m": 106,
     "median_psf_12m": 1361,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.300442+00:00",
+    "computed_at": "2026-12-16T12:56:49.795193+00:00",
     "gec": {
       "total": 37,
       "velocity": {
@@ -1255,10 +1255,10 @@
     "score_type": "growth_early_cycle",
     "ready_pct_alltime": 2.7,
     "trend_direction": "up",
-    "tx_count_12m": 937,
-    "median_psf_12m": 1515,
+    "tx_count_12m": 940,
+    "median_psf_12m": 1516,
     "offplan_pct": 93.0,
-    "computed_at": "2026-12-15T20:57:10.651729+00:00",
+    "computed_at": "2026-12-16T12:56:50.025991+00:00",
     "gec": {
       "total": 37,
       "velocity": {
@@ -1269,7 +1269,7 @@
       "momentum": {
         "score": 13,
         "max": 25,
-        "pct_change": 4.3,
+        "pct_change": 4.4,
         "direction": "up"
       },
       "appreciation": {
@@ -1285,7 +1285,7 @@
       "entry": {
         "score": 4,
         "max": 10,
-        "entry_ratio": 0.79
+        "entry_ratio": 0.81
       }
     },
     "score": 37,
@@ -1300,7 +1300,7 @@
     "tx_count_12m": 543,
     "median_psf_12m": 3745,
     "offplan_pct": 100.0,
-    "computed_at": "2026-12-15T20:57:10.402395+00:00",
+    "computed_at": "2026-12-16T12:56:49.859340+00:00",
     "gec": {
       "total": 36,
       "velocity": {
@@ -1342,7 +1342,7 @@
     "tx_count_12m": 19,
     "median_psf_12m": 386,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.519674+00:00",
+    "computed_at": "2026-12-16T12:56:49.929205+00:00",
     "ys": {
       "total": 35,
       "momentum": {
@@ -1384,7 +1384,7 @@
     "tx_count_12m": 23,
     "median_psf_12m": 698,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.486425+00:00",
+    "computed_at": "2026-12-16T12:56:49.907803+00:00",
     "ys": {
       "total": 34,
       "momentum": {
@@ -1423,12 +1423,12 @@
     "score_type": "yield_stability",
     "ready_pct_alltime": 100.0,
     "trend_direction": "down",
-    "tx_count_12m": 44,
+    "tx_count_12m": 45,
     "median_psf_12m": 389,
     "offplan_pct": 0.0,
-    "computed_at": "2026-12-15T20:57:10.044573+00:00",
+    "computed_at": "2026-12-16T12:56:49.622171+00:00",
     "ys": {
-      "total": 25,
+      "total": 26,
       "momentum": {
         "score": 0,
         "max": 30,
@@ -1441,9 +1441,9 @@
         "gross_yield_pct": null
       },
       "liquidity": {
-        "score": 6,
+        "score": 7,
         "max": 20,
-        "recency_ratio": 0.57
+        "recency_ratio": 0.65
       },
       "stability": {
         "score": 2,
@@ -1456,7 +1456,7 @@
         "ratio": null
       }
     },
-    "score": 25,
+    "score": 26,
     "color": "red"
   }
 }

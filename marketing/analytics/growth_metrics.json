@@ -1,163 +1,163 @@
 {
-  "generated_at": "2026-12-14T18:50:23.499595+00:00",
+  "generated_at": "2026-12-21T10:16:59.961156+00:00",
   "ga4": {
     "period_7d": {
-      "sessions": 1734,
-      "total_users": 1286,
-      "new_users": 1100,
-      "returning_users_pct": 14.5,
-      "share_events": 2,
+      "sessions": 1162,
+      "total_users": 756,
+      "new_users": 590,
+      "returning_users_pct": 22.0,
+      "share_events": 7,
       "top_sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 1252
+          "sessions": 741
         },
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 422
+          "sessions": 366
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 33
+          "sessions": 25
         },
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 28
-        },
-        {
-          "source": "yandex.kz",
-          "medium": "referral",
-          "sessions": 12
+          "sessions": 18
         },
         {
           "source": "chatgpt.com",
           "medium": "ai-assistant",
-          "sessions": 7
+          "sessions": 13
         },
         {
-          "source": "facebook.com",
+          "source": "yandex.kz",
           "medium": "referral",
-          "sessions": 2
-        },
-        {
-          "source": "l.instagram.com",
-          "medium": "referral",
-          "sessions": 2
-        },
-        {
-          "source": "m.facebook.com",
-          "medium": "referral",
-          "sessions": 2
+          "sessions": 11
         },
         {
           "source": "ntp.msn.com",
           "medium": "referral",
           "sessions": 2
+        },
+        {
+          "source": "notadubaibroker.com",
+          "medium": "referral",
+          "sessions": 1
+        },
+        {
+          "source": "select.investdubairealestate.co",
+          "medium": "referral",
+          "sessions": 1
+        },
+        {
+          "source": "whatsapp",
+          "medium": "share",
+          "sessions": 1
         }
       ],
       "top_landing_pages": [
         {
           "page": "/",
-          "sessions": 348
+          "sessions": 303
         },
         {
           "page": "(not set)",
-          "sessions": 70
+          "sessions": 67
         },
         {
           "page": "/?range=1m",
-          "sessions": 19
+          "sessions": 20
         },
         {
-          "page": "",
+          "page": "/investors/calculator",
           "sessions": 13
-        },
-        {
-          "page": "/project/Sea La Vie?project=Sea+La+Vie&layout=2+beds",
-          "sessions": 12
         },
         {
           "page": "/ar",
           "sessions": 11
         },
         {
-          "page": "/?district=Ghadeer+Al+Tayr",
-          "sessions": 8
+          "page": "/project/Sea La Vie?project=Sea+La+Vie&layout=2+beds",
+          "sessions": 11
         },
         {
-          "page": "/?project=Noya+-+Phase+3+-+Luma",
-          "sessions": 8
+          "page": "",
+          "sessions": 10
+        },
+        {
+          "page": "/project/Riviera Residences?project=Riviera+Residences",
+          "sessions": 10
+        },
+        {
+          "page": "/?project=Diva+At+The+Bay+1&range=3m&layout=1+bed",
+          "sessions": 9
+        },
+        {
+          "page": "/?project=Diva+At+The+Bay+2&range=3m&layout=1+bed",
+          "sessions": 9
         },
         {
           "page": "/?project=Saadiyat+Grove+-+The+Source+Terraces",
+          "sessions": 9
+        },
+        {
+          "page": "/?range=3y",
+          "sessions": 9
+        },
+        {
+          "page": "/rental?rsort=median_rent&rdir=desc",
           "sessions": 8
         },
         {
-          "page": "/investors/calculator",
-          "sessions": 8
-        },
-        {
-          "page": "/investors/pipeline",
-          "sessions": 8
-        },
-        {
-          "page": "/rental?rsort=median_rent&rdir=desc&ry=2025&rl=2+beds",
-          "sessions": 8
-        },
-        {
-          "page": "/?project=Al+Maryah+Vista&layout=1+bed",
+          "page": "/?layout=3+beds",
           "sessions": 7
         },
         {
-          "page": "/?project=Al+Maryah+Vista&range=3m&layout=1+bed",
-          "sessions": 7
-        },
-        {
-          "page": "/?project=Al+Maryah+Vista+I&range=3m&layout=studio",
+          "page": "/?project=Louvre+Residences&range=3m&layout=studio",
           "sessions": 7
         }
       ]
     },
     "period_30d": {
-      "sessions": 5407,
-      "total_users": 3199,
-      "new_users": 2913,
-      "returning_users_pct": 8.9,
-      "share_events": 9,
+      "sessions": 5016,
+      "total_users": 3055,
+      "new_users": 2762,
+      "returning_users_pct": 9.6,
+      "share_events": 10,
       "top_sources": [
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 3602
+          "sessions": 3423
         },
         {
           "source": "google",
           "medium": "organic",
-          "sessions": 1516
+          "sessions": 1385
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 99
+          "sessions": 89
         },
         {
           "source": "yandex.kz",
           "medium": "referral",
-          "sessions": 40
-        },
-        {
-          "source": "(not set)",
-          "medium": "(not set)",
-          "sessions": 39
+          "sessions": 41
         },
         {
           "source": "chatgpt.com",
           "medium": "ai-assistant",
-          "sessions": 21
+          "sessions": 29
+        },
+        {
+          "source": "(not set)",
+          "medium": "(not set)",
+          "sessions": 23
         },
         {
           "source": "l.instagram.com",
@@ -165,81 +165,81 @@
           "sessions": 8
         },
         {
-          "source": "facebook.com",
-          "medium": "referral",
-          "sessions": 5
-        },
-        {
           "source": "ntp.msn.com",
           "medium": "referral",
-          "sessions": 5
+          "sessions": 6
         },
         {
-          "source": "m.facebook.com",
+          "source": "facebook.com",
           "medium": "referral",
           "sessions": 4
+        },
+        {
+          "source": "whatsapp",
+          "medium": "share",
+          "sessions": 3
         }
       ],
       "top_landing_pages": [
         {
           "page": "/",
-          "sessions": 1371
+          "sessions": 1261
         },
         {
           "page": "(not set)",
-          "sessions": 288
+          "sessions": 275
         },
         {
           "page": "/?range=1m",
-          "sessions": 60
+          "sessions": 66
         },
         {
           "page": "/ar",
-          "sessions": 49
-        },
-        {
-          "page": "/investors/calculator",
-          "sessions": 49
+          "sessions": 42
         },
         {
           "page": "/project/Sea La Vie?project=Sea+La+Vie&layout=2+beds",
-          "sessions": 40
+          "sessions": 41
         },
         {
-          "page": "/?project=Noya+-+Phase+3+-+Luma",
-          "sessions": 27
-        },
-        {
-          "page": "/project/Rixos Residences Al Reem Island?project=Rixos+Residences+Al+Reem+Island&range=1m",
-          "sessions": 25
+          "page": "/investors/calculator",
+          "sessions": 38
         },
         {
           "page": "/?district=Al+Reem+Island",
           "sessions": 24
         },
         {
-          "page": "/?project=Manarat+Living+Ii&layout=2+beds",
+          "page": "/?project=Noya+-+Phase+3+-+Luma",
           "sessions": 24
         },
         {
-          "page": "/rental?rsort=median_rent&rdir=desc",
-          "sessions": 22
-        },
-        {
-          "page": "/?district=Yas+Island",
-          "sessions": 21
+          "page": "/project/Rixos Residences Al Reem Island?project=Rixos+Residences+Al+Reem+Island&range=1m",
+          "sessions": 24
         },
         {
           "page": "/?project=Diva+At+The+Bay+1&range=3m&layout=1+bed",
-          "sessions": 20
+          "sessions": 23
         },
         {
           "page": "/?project=Diva+At+The+Bay+2&range=3m&layout=1+bed",
-          "sessions": 20
+          "sessions": 23
         },
         {
-          "page": "/?project=Manarat+Living+I&layout=2+beds",
-          "sessions": 20
+          "page": "/?project=Sunstone&propType=apartment&layout=1+bed",
+          "sessions": 23
+        },
+        {
+          "page": "/rental?rsort=median_rent&rdir=desc",
+          "sessions": 23
+        },
+        {
+          "page": "/?layout=3+beds",
+          "sessions": 22
+        },
+        {
+          "page": "/?project=Manarat+Living+Ii&layout=2+beds",
+          "sessions": 22
         }
       ]
     }

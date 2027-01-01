@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T18:43:35.247892+00:00",
-  "total_licensed": 448,
+  "generated_at": "2027-01-01T09:21:24.650856+00:00",
+  "total_licensed": 441,
   "by_profession": [
     {
       "label": "Brokers",
@@ -8,11 +8,11 @@
     },
     {
       "label": "Surveyors",
-      "count": 136
+      "count": 126
     },
     {
       "label": "Evaluators",
-      "count": 137
+      "count": 138
     },
     {
       "label": "Account trustees",
@@ -20,7 +20,7 @@
     },
     {
       "label": "Developers",
-      "count": 143
+      "count": 145
     },
     {
       "label": "Auctioneers",
@@ -28,9 +28,9 @@
     }
   ],
   "developer_breakdown": {
-    "Secondary Developer": 100,
-    "Primary Developer": 35,
-    "BUROOJ PROPERTIES - LLC": 1
+    "Secondary Developer": 101,
+    "Primary Developer": 32,
+    "Test Company": 1
   },
   "broker_breakdown": {},
   "samples": {
@@ -64,10 +64,6 @@
         "classification": "Evaluator"
       },
       {
-        "name": "ADAM MOHAMED IBRAHIM IDRIS MOHAMED",
-        "classification": "Evaluator"
-      },
-      {
         "name": "AHMED A S JABER",
         "classification": "Evaluator"
       },
@@ -81,6 +77,10 @@
       },
       {
         "name": "AHMED W A ALMALLAHI",
+        "classification": "Evaluator"
+      },
+      {
+        "name": "AHMET OZGUR",
         "classification": "Evaluator"
       }
     ],
@@ -132,11 +132,11 @@
         "classification": "Surveying"
       },
       {
-        "name": "AHMED ABDELRHMAN AHMED DAF ALLA",
+        "name": "AHMED ALI ABDULKARIM AHMED",
         "classification": "Surveying"
       },
       {
-        "name": "AHMED ALI ABDULKARIM AHMED",
+        "name": "AHMED HASSAN BAKRY AHMED",
         "classification": "Surveying"
       }
     ],
@@ -200,11 +200,11 @@
         "classification": "Secondary Developer"
       },
       {
-        "name": "ABDULWAHID FAQEEH INVESTMENT COMPANY",
-        "classification": "Primary Developer"
+        "name": "ABK INVESTMENTS L.L.C.",
+        "classification": "Secondary Developer"
       },
       {
-        "name": "ABK INVESTMENTS L.L.C.",
+        "name": "ABOU EID REAL ESTATE DEVELOPMENT LLC - BRANCH OF ABU DHABI",
         "classification": "Secondary Developer"
       },
       {

@@ -3,6 +3,28 @@
   "parse_errors": 0,
   "projects": [
     {
+      "name": "Yas Riva Reserve",
+      "type": "Villas",
+      "status": "New",
+      "project_number": "20260001615652",
+      "completion_pct": 0,
+      "classification": "Residential",
+      "district": "Al Bahyah",
+      "community": "Ba Al Ghaiylam",
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE771/image-galary/final/218511696991944.png"
+    },
+    {
+      "name": "Talay",
+      "type": "Villas",
+      "status": "New",
+      "project_number": "20260001025790",
+      "completion_pct": 0,
+      "classification": "Residential",
+      "district": "Al Saadiyat Island",
+      "community": "SDW4",
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE725/image-galary/final/855994073419977.jpeg"
+    },
+    {
       "name": "Ohana Development Manchester City Yas Residences - B",
       "type": "Plot",
       "status": "New",
@@ -11,7 +33,7 @@
       "classification": null,
       "district": "Al Rahah",
       "community": "RBE1",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE763/image-galary/final/509042274395108.png"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE763/image-galary/final/509042274395108.png"
     },
     {
       "name": "The Canopies Sanctuary",
@@ -22,7 +44,7 @@
       "classification": "Mixed use",
       "district": "Yas Island",
       "community": "YN2",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE757/image-galary/final/355957526021054.png"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE757/image-galary/final/355957526021054.png"
     },
     {
       "name": "Pearl Beach View",
@@ -33,7 +55,7 @@
       "classification": "Residential",
       "district": "Al Rahah",
       "community": "RBW15",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE758/image-galary/final/742027188940530.png"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE758/image-galary/final/742027188940530.png"
     },
     {
       "name": "Fay Hills (Fay Woods)",
@@ -44,7 +66,7 @@
       "classification": "Residential",
       "district": "Khalifa City",
       "community": "SE45_03",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE759/image-galary/final/443076562957224.png"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE759/image-galary/final/443076562957224.png"
     },
     {
       "name": "Wujod 98",
@@ -55,7 +77,7 @@
       "classification": "Mixed use",
       "district": "Al Shamkhah",
       "community": "SH36",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE756/image-galary/final/846683520210939.jpeg"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE756/image-galary/final/846683520210939.jpeg"
     },
     {
       "name": "Ramhan Marina - The Pier & The Harbor",
@@ -66,7 +88,7 @@
       "classification": "Mixed use",
       "district": "Ramhan Island",
       "community": "Ramhan Island",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE755/image-galary/final/154487328875005.jpg"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE755/image-galary/final/154487328875005.jpg"
     },
     {
       "name": "Wadeem Gardens",
@@ -77,7 +99,7 @@
       "classification": null,
       "district": "Al Hidayriyyat",
       "community": "Al Hidayriyyat Island",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE737/image-galary/final/452018897986006.jpg"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE737/image-galary/final/452018897986006.jpg"
     },
     {
       "name": "Executive Beach Residences",
@@ -88,7 +110,7 @@
       "classification": "Residential",
       "district": "Yas Island",
       "community": "YS3_06",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE754/image-galary/final/818089674710285.jpg"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE754/image-galary/final/818089674710285.jpg"
     },
     {
       "name": "THE WADI ( PHASE 1 )",
@@ -99,7 +121,7 @@
       "classification": "Mixed use",
       "district": "Al Rahah",
       "community": "RBE1",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE739/image-galary/final/630112701604866.png"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE739/image-galary/final/630112701604866.png"
     },
     {
       "name": "Sei Saadiyat 1",
@@ -110,29 +132,7 @@
       "classification": "Mixed use",
       "district": "Al Saadiyat Island",
       "community": "SDN8",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE730/image-galary/final/553285625056881.png"
-    },
-    {
-      "name": "Ohana Development Manchester City Yas Residences - G",
-      "type": "Plot",
-      "status": "New",
-      "project_number": "20260001530866",
-      "completion_pct": 0,
-      "classification": null,
-      "district": "Al Rahah",
-      "community": "RBE1",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE747/image-galary/final/732544317944740.jpeg"
-    },
-    {
-      "name": "Ohana Development Manchester City Yas Residences - F",
-      "type": "Plot",
-      "status": "New",
-      "project_number": "20260001530873",
-      "completion_pct": 0,
-      "classification": null,
-      "district": "Al Rahah",
-      "community": "RBE1",
-      "image_url": "https://dmtstrguae1dev.blob.core.windows.net/public/projects/prd/AE748/image-galary/final/923186830582086.jpeg"
+      "image_url": "https://stadresstrgprddmtaen001.blob.core.windows.net/public/projects/prd/AE730/image-galary/final/553285625056881.png"
     }
   ]
 }

@@ -126,8 +126,9 @@ def inject_header_if_missing(path: str) -> bool:
 DEFAULT_LOOKBACK_DAYS = 7
 
 # ADREC keeps adding sales to dates it has already published, so every run
-# re-downloads this many days and the consumers replace that period.
-REFETCH_DAYS = 30
+# re-downloads this many days and the consumers replace that period. The
+# quarterly sweep in data-refresh.yml raises it to catch very late entries.
+REFETCH_DAYS = int(os.environ.get("REFETCH_DAYS") or 30)
 
 
 

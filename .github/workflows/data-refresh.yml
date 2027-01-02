@@ -3,7 +3,16 @@ name: Daily Data Refresh & Deploy
 on:
   schedule:
     - cron: '0 2 * * *'   # 06:00 GST (UTC+4) every day
+    - cron: '0 4 2 1,4,7,10 *'   # quarterly sweep: 2 Jan / Apr / Jul / Oct
   workflow_dispatch:        # manually runnable from GitHub Actions tab
+    inputs:
+      refetch_days:
+        description: 'Days to re-download (30 = normal, 730 = full sweep)'
+        default: '30'
+
+# The sweep and the daily run both rewrite the data, so never run them at once.
+concurrency:
+  group: data-refresh
 
 permissions:
   contents: write
@@ -38,6 +47,7 @@ jobs:
         # it. Fail the run loudly the first day it breaks so we know to fix it.
         env:
           GOOGLE_CREDENTIALS_JSON: ${{ secrets.GOOGLE_CREDENTIALS_JSON }}
+          REFETCH_DAYS: ${{ github.event.schedule == '0 4 2 1,4,7,10 *' && '730' || inputs.refetch_days || '30' }}
         run: python scripts/fetch_adrec.py
 
       # Always upload debug artifacts so failures can be diagnosed

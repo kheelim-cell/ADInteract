@@ -58,7 +58,7 @@ jobs:
       - name: Append new rows to Google Sheet (backup — non-critical)
         env:
           GOOGLE_CREDENTIALS_JSON: ${{ secrets.GOOGLE_CREDENTIALS_JSON }}
-        run: python scripts/update_sheets.py || echo "⚠️  Sheet update failed — parquet already written, continuing"
+        run: python scripts/update_sheets.py || echo "::warning title=Google Sheet backup failed::Site data is fine, but these rows were not saved to the Sheet. See this step's log."
 
       # Rental index fetch moved to its own quarterly workflow
       # (.github/workflows/rental-refresh.yml) — the ADREC interactive-map

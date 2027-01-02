@@ -222,6 +222,12 @@ def update():
     append_rows = truly_new.astype(str).values.tolist()
     next_row = existing_row_count + 2  # +1 for 1-based index, +1 for header row
 
+    # ws.update() can't write past the grid, so grow the tab first.
+    shortfall = next_row + len(append_rows) - 1 - ws.row_count
+    if shortfall > 0:
+        ws.add_rows(shortfall)
+        print(f"  Added {shortfall:,} rows to the sheet grid")
+
     total_chunks = math.ceil(len(append_rows) / CHUNK_SIZE)
     for i in range(0, len(append_rows), CHUNK_SIZE):
         chunk = append_rows[i : i + CHUNK_SIZE]

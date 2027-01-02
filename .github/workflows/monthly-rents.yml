@@ -1,0 +1,49 @@
+name: Monthly Rents Refresh
+
+on:
+  schedule:
+    - cron: '0 5 5,20 * *'   # 5th and 20th, so a late monthly publication is caught
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Shares the data workflows' lock so two jobs never push at once.
+concurrency:
+  group: data-refresh
+
+jobs:
+  refresh-rents:
+    runs-on: ubuntu-22.04   # pinned: Playwright 1.44 needs libasound2 (not in 24.04)
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - run: pip install -r scripts/requirements.txt
+
+      - run: playwright install chromium --with-deps
+
+      - name: Fetch monthly rents
+        run: python scripts/fetch_rent_monthly.py
+
+      - name: Commit data files to main
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add static/data/rent_monthly.json static/data/abu-dhabi-monthly-rents.xlsx
+          git diff --staged --quiet && exit 0
+          git commit -m "data: monthly rents $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_SENDER: ${{ secrets.GMAIL_SENDER }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+        run: python scripts/notify_failure.py

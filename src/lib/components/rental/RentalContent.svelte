@@ -17,6 +17,7 @@
   import PopularAreaChips from '$lib/components/ui/PopularAreaChips.svelte';
   import RentalStatsGrid from './RentalStatsGrid.svelte';
   import RentalTrendChart from './RentalTrendChart.svelte';
+  import RentalMonthlyRents from './RentalMonthlyRents.svelte';
   import RentalNewVsRenewChart from './RentalNewVsRenewChart.svelte';
 
   import RentalTable from './RentalTable.svelte';
@@ -204,6 +205,13 @@
 
   <!-- Sponsored ad strip — rental context -->
   <AdStrip context="rental" />
+
+  <!-- Monthly rents (ADREC), popular areas -->
+  <GatedSection>
+    <GatedBlur>
+      <RentalMonthlyRents district={$rentalFilters.district ?? ''} />
+    </GatedBlur>
+  </GatedSection>
 
   <!-- Row 1: Trend + New vs Renewal -->
   <GatedSection>

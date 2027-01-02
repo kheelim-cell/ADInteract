@@ -38,7 +38,7 @@ from playwright.async_api import async_playwright
 
 
 # Copy of the relevant helpers from fetch_adrec.py (avoid circular imports)
-ADREC_URL   = "https://www.dari.ae/adrec/MarketDetails.html"
+ADREC_URL   = "https://marketintel.quanta.ae/adrec/MarketDetails.html"
 DEBUG_DIR   = "scripts/data"
 
 TRANSACTION_COLUMNS = {

@@ -25,7 +25,9 @@ from pathlib import Path
 from playwright.async_api import async_playwright
 
 # ── Config ──────────────────────────────────────────────────────────────────
-ADREC_URL   = "https://www.dari.ae/adrec/MarketDetails.html"
+# Host behind the dashboard embedded at adrec.gov.ae/en/property_and_index/adrec-dashboard.
+# It moved off www.dari.ae in Dec 2026 (dari.ae now shows CI a maintenance page).
+ADREC_URL   = "https://marketintel.quanta.ae/adrec/MarketDetails.html"
 OUTPUT_PATH = "scripts/data/adrec_raw.csv"
 DEBUG_DIR   = "scripts/data"
 

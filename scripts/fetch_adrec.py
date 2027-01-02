@@ -125,6 +125,10 @@ def inject_header_if_missing(path: str) -> bool:
 # How many days back to look if we can't determine last sheet date
 DEFAULT_LOOKBACK_DAYS = 7
 
+# ADREC keeps adding sales to dates it has already published, so every run
+# re-downloads this many days and the consumers replace that period.
+REFETCH_DAYS = 30
+
 
 
 META_JSON_PATH = "static/data/meta.json"
@@ -683,20 +687,14 @@ async def fetch():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     today = date.today()
 
-    # Determine the date window: last_parquet_date+1 → today
+    # Determine the date window: last_parquet_date - REFETCH_DAYS → today
     print("[1/5] Checking last date in local parquet (meta.json)…")
     last_date = get_last_parquet_date()
-    start_date = last_date + timedelta(days=1)
-
-    # Safety: if last_date is today or future, nothing to fetch
-    if start_date > today:
-        print(f"  Sheet is already up to date (last={last_date}). Nothing to fetch.")
-        # Write an empty sentinel so update_sheets.py can detect this
-        Path(OUTPUT_PATH).write_text("")
-        return
+    start_date = min(last_date, today) - timedelta(days=REFETCH_DAYS)
+    # Any row inside the window is useful, including ones for old dates.
+    expect_after = start_date - timedelta(days=1)
 
     print(f"  Fetching window: {start_date} → {today}")
-    print(f"  Expecting data after: {last_date}")
 
     async with async_playwright() as p:
         # Use system Chrome channel locally on Windows (bundled chromium has
@@ -752,7 +750,7 @@ async def fetch():
         await page.wait_for_timeout(1_000)
 
         print("[5/5] Downloading export…")
-        result = await try_export_buttons(page, OUTPUT_PATH, expect_after=last_date)
+        result = await try_export_buttons(page, OUTPUT_PATH, expect_after=expect_after)
 
         if result == "no_new_data":
             # The scrape worked, ADREC just hasn't published anything newer than

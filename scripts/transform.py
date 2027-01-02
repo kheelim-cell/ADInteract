@@ -7,9 +7,8 @@ transforms it, then writes:
   - static/data/meta.json              (row count, date range, dropdown lists)
 
 Two modes:
-  - Incremental (default): if an existing parquet is present, the CSV is
-    treated as a delta of new rows. New rows are appended to the existing
-    parquet, avoiding a full rebuild.
+  - Incremental (default): if an existing parquet is present, the CSV's date
+    range replaces the same range in the parquet; other dates are untouched.
   - Full rebuild: pass --full or delete the existing parquet to rebuild from
     the CSV alone (used for backfills or schema changes).
 
@@ -189,6 +188,24 @@ def build_meta(final: pd.DataFrame) -> dict:
     }
 
 
+def replace_period(existing: pd.DataFrame, new: pd.DataFrame) -> pd.DataFrame:
+    """
+    Swap the period covered by a fresh export into the existing data. ADREC adds
+    sales to past dates, so appending only newer dates loses them. Replacing the
+    whole period picks them up without duplicating rows.
+    """
+    start, end = new["sale_date"].min(), new["sale_date"].max()
+    inside = existing["sale_date"].between(start, end)
+    if len(new) < 0.9 * inside.sum():
+        sys.exit(f"Export for {start.date()} to {end.date()} has {len(new):,} rows but "
+                 f"{inside.sum():,} are already stored. Looks truncated — not replacing.")
+    print(f"  Replacing {start.date()} to {end.date()}: {inside.sum():,} stored → {len(new):,} fresh rows")
+    for col in existing.columns:
+        if col not in new.columns:
+            new = new.assign(**{col: pd.NA})
+    return pd.concat([existing[~inside], new[existing.columns]], ignore_index=True)
+
+
 def load_existing_parquet() -> pd.DataFrame | None:
     """Load the existing parquet as a DataFrame, or return None if absent."""
     if not os.path.exists(OUTPUT_PARQUET):
@@ -325,19 +342,10 @@ def transform(full_rebuild: bool = False):
     if not full_rebuild:
         existing = load_existing_parquet()
         if existing is not None:
-            existing_max = existing["sale_date"].max()
-            # Keep only rows genuinely newer than what's already in the parquet
-            truly_new = final[final["sale_date"] > existing_max]
-            if len(truly_new) == 0:
-                print("  No rows newer than existing parquet — nothing to append.")
+            if len(final) == 0:
+                print("  Export has no usable rows — parquet unchanged.")
                 return
-            print(f"  Appending {len(truly_new):,} rows (after {existing_max.date()}) to existing {len(existing):,}")
-            # Ensure schema compatibility before concat
-            for col in existing.columns:
-                if col not in truly_new.columns:
-                    truly_new = truly_new.copy()
-                    truly_new[col] = pd.NA
-            final = pd.concat([existing, truly_new[existing.columns]], ignore_index=True)
+            final = replace_period(existing, final)
             print(f"  Combined row count: {len(final):,}")
         else:
             print("  No existing parquet found — doing full write.")

@@ -181,7 +181,9 @@ def update():
     # future. See the sanity check below for defense against this class
     # of bug recurring from any other cause.
     existing_dates_raw = ws.col_values(date_col_idx)[1:]  # skip header
-    existing_dates = pd.to_datetime(existing_dates_raw, dayfirst=False, errors="coerce").dropna()
+    all_dates = pd.to_datetime(pd.Series(existing_dates_raw, dtype=str), format="mixed",
+                               dayfirst=False, errors="coerce")
+    existing_dates = all_dates.dropna()
     if len(existing_dates) == 0:
         raise RuntimeError(
             "No parseable dates found in sheet date column. "
@@ -205,28 +207,45 @@ def update():
             f"new rows). Check the sheet's actual date column format."
         )
 
-    # Keep only rows with a date strictly after the sheet's max date.
-    # dayfirst=False here too — ADREC's own CSV export is ISO (YYYY-MM-DD),
-    # unambiguous regardless of this flag (per transform.py's comment), so
-    # this specific call was never the active bug, but kept consistent with
-    # the rest of this file rather than leaving a misleading dayfirst=True.
+    # Replace the period the CSV covers: ADREC adds sales to past dates, so
+    # appending only newer dates would lose them. (dayfirst=False: ISO export.)
     new_df[date_col] = pd.to_datetime(new_df[date_col], dayfirst=False, errors="coerce")
-    truly_new = new_df[new_df[date_col].dt.date > max_existing_date].copy()
-    truly_new[date_col] = truly_new[date_col].dt.strftime("%Y-%m-%d")
+    new_df = new_df.dropna(subset=[date_col])
+    start, end = new_df[date_col].min(), new_df[date_col].max()
+    # Sheet row numbers (1-based, row 1 is the header) that fall in the period
+    stale = [i + 2 for i, d in enumerate(all_dates) if start <= d <= end]
+    if len(new_df) < 0.9 * len(stale):
+        raise RuntimeError(
+            f"CSV has {len(new_df):,} rows for {start.date()} to {end.date()} but the sheet "
+            f"has {len(stale):,}. Looks truncated — not replacing."
+        )
 
-    if len(truly_new) == 0:
-        print("No new rows to append — sheet is already up to date.")
-        return
+    new_df[date_col] = new_df[date_col].dt.strftime("%Y-%m-%d")
+    append_rows = new_df.sort_values(date_col, kind="stable").astype(str).values.tolist()
+    print(f"Replacing {start.date()} to {end.date()}: {len(stale):,} sheet rows → {len(append_rows):,}")
 
-    print(f"Appending {len(truly_new):,} new rows (dates after {max_existing_date})…")
-    append_rows = truly_new.astype(str).values.tolist()
-    next_row = existing_row_count + 2  # +1 for 1-based index, +1 for header row
+    grid_rows = ws.row_count
+    if stale:
+        blocks = []
+        for r in stale:
+            if blocks and r == blocks[-1][1] + 1:
+                blocks[-1][1] = r
+            else:
+                blocks.append([r, r])
+        # Delete bottom-up so earlier row numbers stay valid
+        sh.batch_update({"requests": [
+            {"deleteDimension": {"range": {"sheetId": ws.id, "dimension": "ROWS",
+                                           "startIndex": first - 1, "endIndex": last}}}
+            for first, last in reversed(blocks)
+        ]})
+        grid_rows -= len(stale)
 
-    # ws.update() can't write past the grid, so grow the tab first.
-    shortfall = next_row + len(append_rows) - 1 - ws.row_count
-    if shortfall > 0:
-        ws.add_rows(shortfall)
-        print(f"  Added {shortfall:,} rows to the sheet grid")
+    next_row = existing_row_count - len(stale) + 2  # +1 for 1-based, +1 for header
+
+    # ws.update() can't write past the grid, so size the tab first.
+    last_row = next_row + len(append_rows) - 1
+    if last_row > grid_rows:
+        ws.resize(rows=last_row)
 
     total_chunks = math.ceil(len(append_rows) / CHUNK_SIZE)
     for i in range(0, len(append_rows), CHUNK_SIZE):
@@ -236,7 +255,7 @@ def update():
         chunk_num = i // CHUNK_SIZE + 1
         print(f"  Chunk {chunk_num}/{total_chunks} appended (from row {row_num})")
 
-    print(f"Append complete. Sheet now has ~{existing_row_count + len(truly_new):,} rows.")
+    print(f"Done. Sheet now has ~{existing_row_count - len(stale) + len(append_rows):,} rows.")
 
 
 if __name__ == "__main__":
